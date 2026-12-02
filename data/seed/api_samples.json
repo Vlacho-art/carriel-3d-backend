@@ -1,0 +1,129 @@
+{
+  "open_meteo": {
+    "current": {
+      "interval": 900,
+      "temperature_2m": 21.5,
+      "time": "2026-12-02T16:15"
+    },
+    "current_units": {
+      "interval": "seconds",
+      "temperature_2m": "°C",
+      "time": "iso8601"
+    },
+    "daily": {
+      "precipitation_probability_max": [
+        96,
+        100,
+        100,
+        100,
+        99,
+        100,
+        92
+      ],
+      "temperature_2m_max": [
+        27.4,
+        26.8,
+        28.1,
+        26.0,
+        24.8,
+        24.6,
+        26.7
+      ],
+      "time": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
+      ]
+    },
+    "daily_units": {
+      "precipitation_probability_max": "%",
+      "temperature_2m_max": "°C",
+      "time": "iso8601"
+    },
+    "elevation": 1509.0,
+    "generationtime_ms": 0.08416175842285156,
+    "latitude": 6.2214413,
+    "license": "CC BY 4.0",
+    "longitude": -75.55185,
+    "timezone": "America/Bogota",
+    "timezone_abbreviation": "GMT-5",
+    "utc_offset_seconds": -18000
+  },
+  "overpass": {
+    "elements": [
+      {
+        "id": 1307002,
+        "tags": {
+          "DANE:area": "86.00",
+          "DANE:departamento": "5",
+          "admin_level": "6",
+          "boundary": "administrative",
+          "clcfile": "MunicipiosDepartamentos/ADM_Municipios.shp",
+          "divipola": "05576",
+          "entidad_te": "Cabecera Municipal",
+          "is_in:country": "Colombia",
+          "is_in:state": "Antioquia",
+          "name": "Pueblorrico",
+          "objectid": "4086",
+          "source": "OCHA - SIGOT",
+          "type": "boundary",
+          "wikidata": "Q1576028",
+          "wikipedia": "es:Pueblorrico"
+        },
+        "type": "relation"
+      },
+      {
+        "id": 1307003,
+        "tags": {
+          "DANE:area": "195.00",
+          "DANE:departamento": "5",
+          "admin_level": "6",
+          "boundary": "administrative",
+          "clcfile": "MunicipiosDepartamentos/ADM_Municipios.shp",
+          "divipola": "05368",
+          "entidad_te": "Cabecera Municipal",
+          "is_in:country": "Colombia",
+          "is_in:state": "Antioquia",
+          "name": "Jericó",
+          "objectid": "4085",
+          "source": "OCHA - SIGOT",
+          "type": "boundary"
+        },
+        "type": "relation"
+      }
+    ],
+    "license": "ODbL",
+    "total": 131
+  },
+  "terrain_tiles": {
+    "center_m": 2056.0,
+    "size": [
+      256,
+      256
+    ],
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/148/247.png"
+  },
+  "wikipedia": {
+    "content_urls": {
+      "desktop": {
+        "edit": "https://es.wikipedia.org/wiki/Medell%C3%ADn?action=edit",
+        "page": "https://es.wikipedia.org/wiki/Medell%C3%ADn",
+        "revisions": "https://es.wikipedia.org/wiki/Medell%C3%ADn?action=history",
+        "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Medell%C3%ADn"
+      },
+      "mobile": {
+        "edit": "https://es.wikipedia.org/wiki/Medell%C3%ADn?action=edit",
+        "page": "https://es.wikipedia.org/wiki/Medell%C3%ADn",
+        "revisions": "https://es.wikipedia.org/wiki/Special:History/Medell%C3%ADn",
+        "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Medell%C3%ADn"
+      }
+    },
+    "extract": "Medellín, oficialmente Medellín, Distrito Especial de Ciencia, Tecnología e Innovación, es la capital del departamento de Antioquia, Colombia. Está ubicada en la parte más ancha de la región natural conocida como Valle de Aburrá, en la cordillera central de los Andes. Se extiende por ambas orillas del río Medellín, que la atraviesa de sur a norte, y es el municipio principal del área metropolitana del Valle de Aburrá. Es la ciudad más poblada del departamento y la segunda más poblada del país después de Bogotá. Este municipio fue declarado distrito especial de ciencia, tecnología e innovación por el Acto Legislativo n.º 01 de 2021 y los artículos 328 y 356 de la Constitución Política e instrumentalizado por la ley 2286 de 2023.",
+    "license": "CC BY-SA",
+    "title": "Medellín"
+  }
+}
