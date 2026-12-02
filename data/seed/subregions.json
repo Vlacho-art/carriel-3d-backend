@@ -1,0 +1,92 @@
+{
+  "source": "OpenStreetMap (relaciones admin_level=5)",
+  "license": "ODbL",
+  "subregions": [
+    {
+      "id": "bajo-cauca",
+      "name": "Bajo Cauca",
+      "osm_relation": 7154361
+    },
+    {
+      "id": "magdalena-medio",
+      "name": "Magdalena Medio",
+      "osm_relation": 7154360
+    },
+    {
+      "id": "nordeste",
+      "name": "Nordeste",
+      "osm_relation": 7154359
+    },
+    {
+      "id": "norte",
+      "name": "Norte",
+      "osm_relation": 7154365
+    },
+    {
+      "id": "occidente",
+      "name": "Occidente",
+      "osm_relation": 7154366
+    },
+    {
+      "id": "oriente",
+      "name": "Oriente",
+      "osm_relation": 7154364
+    },
+    {
+      "id": "suroeste",
+      "name": "Suroeste",
+      "osm_relation": 7154368
+    },
+    {
+      "id": "uraba",
+      "name": "Urabá",
+      "osm_relation": 7154367
+    },
+    {
+      "id": "valle-de-aburra",
+      "name": "Valle de Aburrá",
+      "osm_relation": 7154369
+    }
+  ],
+  "excluded_relations": [
+    {
+      "osm_relation": 18999202,
+      "name": "El Vesubio",
+      "reason": "Marcada admin_level=6 sin DIVIPOLA y contenida en San Roque"
+    },
+    {
+      "osm_relation": 19013950,
+      "name": "Obregón",
+      "reason": "Marcada admin_level=6 sin DIVIPOLA y contenida en Santa Fe de Antioquia"
+    },
+    {
+      "osm_relation": 19078813,
+      "name": "Cucurucho",
+      "reason": "Marcada admin_level=6 sin DIVIPOLA y contenida en Briceño"
+    },
+    {
+      "osm_relation": 19267535,
+      "name": "La Zuleja",
+      "reason": "Marcada admin_level=6 sin DIVIPOLA y contenida en Urrao"
+    },
+    {
+      "osm_relation": 19270344,
+      "name": "Brechoncito",
+      "reason": "Marcada admin_level=6 sin DIVIPOLA y contenida en Urrao"
+    },
+    {
+      "osm_relation": 19270345,
+      "name": "Penderisco Arriba",
+      "reason": "Marcada admin_level=6 sin DIVIPOLA y contenida en Urrao"
+    }
+  ],
+  "overrides": [
+    {
+      "municipality_id": "caicedo",
+      "subregion_id": "occidente",
+      "reason": "El límite de subregión de OSM lo deja en Suroeste; la división oficial lo ubica en Occidente",
+      "source": "https://es.wikipedia.org/wiki/Subregiones_de_Antioquia (CC BY-SA), que cita a la Gobernación de Antioquia",
+      "checked": "2026-12-02"
+    }
+  ]
+}

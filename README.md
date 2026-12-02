@@ -36,3 +36,28 @@ Wikimedia y Overpass.
 1. Crear un Blueprint desde el repositorio con el `render.yaml` de la raíz.
 2. Definir `CORS_ALLOWED_ORIGINS` con la URL de Vercel.
 3. Tras comprobar HTTPS, poner `DJANGO_SSL_REDIRECT=true`.
+
+## Tarifas de referencia (T14)
+
+`data/seed/tariffs_reference.csv` está vacío a propósito: cada fila debe ser una tarifa real que
+alguien consultó. Se necesitan al menos 100 filas (CA-10), la mayoría de alojamiento.
+
+| Columna | Valores |
+|---|---|
+| `rubro` | `alojamiento`, `comida`, `actividades` o `transporte` |
+| `tipo` | Clase concreta: `hotel`, `hostal`, `finca`, `almuerzo`, `entrada`, `bus`… |
+| `nombre` | Establecimiento, actividad o ruta |
+| `municipio_id` | Identificador de `municipalities/`, por ejemplo `guatape` |
+| `subregion_id` | Identificador de `data/seed/subregions.json`, por ejemplo `oriente` |
+| `estrellas` | 1 a 5 si es alojamiento y se conoce; si no, vacío |
+| `temporada` | `alta` o `baja` |
+| `unidad` | `noche_persona`, `noche_habitacion`, `plato`, `entrada` o `trayecto` |
+| `precio_cop` | Número entero, sin puntos ni símbolo |
+| `fuente` | Quién publica el precio (sitio del establecimiento, alcaldía, cartelera…) |
+| `fuente_url` | Enlace; vacío si la consulta fue presencial o por teléfono (explicar en `notas`) |
+| `fecha_consulta` | `AAAA-MM-DD` |
+| `notas` | Opcional. Sin nombres ni teléfonos de personas (NN-08) |
+
+Se registran precios publicados por el establecimiento u otras fuentes abiertas, no copiados de
+plataformas que exijan clave o registro.
+
