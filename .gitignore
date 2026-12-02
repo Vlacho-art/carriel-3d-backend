@@ -1,0 +1,30 @@
+# Entorno de Python y compilados
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.coverage
+htmlcov/
+staticfiles/
+*.log
+
+# Dependencias de Node, por si se añadieran
+node_modules/
+.next/
+
+# Secretos: solo se versiona .env.example
+.env
+.env.*
+.env.local
+.env.*.local
+!.env.example
+
+# Herramientas locales
+.agents/
+.claude/
+.codex/
+.impeccable/
+.vscode/
+.DS_Store
+Thumbs.db

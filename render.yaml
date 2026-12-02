@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: carriel-3d-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput
+    startCommand: gunicorn carriel.wsgi:application
+    healthCheckPath: /api/v1/health/
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_SSL_REDIRECT
+        value: "false"
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
