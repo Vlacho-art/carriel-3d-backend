@@ -16,4 +16,4 @@ class Municipality:
     name: str
     subregion_id: str
     centroid: dict  # {"lat": float, "lon": float}
-    elevation_m: float | None = None  # se completa con el terreno (T07)
+    elevation_m: float | None = None  # altura en el punto representativo (terreno)
