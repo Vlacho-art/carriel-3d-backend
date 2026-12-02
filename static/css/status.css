@@ -1,0 +1,17 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+body { margin: 0; padding: 3rem 1.25rem; }
+main { max-width: 36rem; margin: 0 auto; }
+h1 { font-size: 1.75rem; line-height: 1.2; text-wrap: balance; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.5rem; margin: 2rem 0; }
+dt { font-weight: 600; }
+dd { margin: 0; font-variant-numeric: tabular-nums; }
+a { display: inline-block; padding-block: 0.625rem; text-underline-offset: 0.2em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+@media (max-width: 400px) {
+  dl { grid-template-columns: 1fr; gap: 0.25rem; }
+  dd { margin-bottom: 0.75rem; }
+}

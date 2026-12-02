@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Estado del servicio · Carriel 3D{% endblock %}
+{% block content %}
+  <h1>El API de Carriel 3D está en funcionamiento</h1>
+  <dl>
+    <dt>Versión</dt>
+    <dd>{{ version }}</dd>
+    <dt>Fecha de los datos</dt>
+    <dd>{{ data_date|default:"Todavía no hay datos cargados" }}</dd>
+  </dl>
+  <p><a href="{% url 'health' %}">Consultar el estado en formato JSON</a></p>
+{% endblock %}

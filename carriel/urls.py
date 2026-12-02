@@ -1,0 +1,11 @@
+"""Rutas raíz: página de estado y API bajo /api/v1/."""
+
+from django.urls import include, path, re_path
+
+from apps.core import views
+
+urlpatterns = [
+    path("", views.status_page, name="status"),
+    path("api/v1/", include("apps.core.urls")),
+    re_path(r"^api/", views.api_not_found),
+]
