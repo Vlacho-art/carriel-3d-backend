@@ -131,7 +131,9 @@ class FeaturedTests(SimpleTestCase):
             },
         ]
         (kept,) = extras.fragments(raw)
-        self.assertEqual(set(kept), {"rating", "text", "date"})
+        self.assertEqual(set(kept), {"author", "rating", "text", "date"})
+        self.assertEqual(kept["author"], "Persona")
+        self.assertEqual(extras.short_name("María Pérez Gómez"), "María P.")
         self.assertLessEqual(len(kept["text"]), extras.MAX_CHARS + 1)
 
     def test_reviews_endpoint_and_lodging_order(self):
@@ -139,7 +141,7 @@ class FeaturedTests(SimpleTestCase):
         body = self.client.get(f"/api/v1/places/{place_id}/reviews/").json()
         self.assertTrue(body["results"])
         for review in body["results"]:
-            self.assertEqual(review["author_alias"], "Huésped")
+            self.assertTrue(review["author_alias"])
             self.assertGreaterEqual(review["rating"], 4)
         listed = self.client.get("/api/v1/places/?municipality=jardin&type=lodging").json()
         self.assertTrue(extras.load()[listed["results"][0]["id"]]["reviews"])
@@ -157,3 +159,11 @@ class FeaturedTests(SimpleTestCase):
         self.assertNotIn("lodging", chosen["excluded"])
         self.assertEqual(chosen["total_mid"], without["total_mid"] + extra)
         self.assertEqual(self.client.get(url + "&lodging=osm:node/1").status_code, 400)
+
+    def test_sights_with_comments_come_first(self):
+        listed = self.client.get("/api/v1/places/?municipality=jardin&type=attraction").json()
+        self.assertTrue(extras.reviews_for(listed["results"][0]["id"]))
+
+    def test_featured_includes_comments(self):
+        body = self.client.get("/api/v1/featured/?subregion=suroeste").json()
+        self.assertTrue(any(place["comments"] for place in body["results"]))
