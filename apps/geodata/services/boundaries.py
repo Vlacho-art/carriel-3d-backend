@@ -139,6 +139,13 @@ def load_snapshot():
     return json.loads(SNAPSHOT_PATH.read_text(encoding="utf-8"))
 
 
+def find_municipality(municipality_id):
+    for item in list_municipalities():
+        if item["id"] == municipality_id:
+            return item
+    raise ApiError("not_found", "El municipio no existe.", 404)
+
+
 def read_overrides():
     """Correcciones documentadas donde el límite de OSM difiere de la división oficial."""
     data = json.loads(SEED_PATH.read_text(encoding="utf-8"))
