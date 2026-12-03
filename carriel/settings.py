@@ -1,6 +1,7 @@
 """Configuración de Django. Sin base de datos, cuentas ni sesiones (NN-01, NN-08)."""
 
 import os
+import sys
 from pathlib import Path
 
 from django.core.management.utils import get_random_secret_key
@@ -54,7 +55,13 @@ TEMPLATES = [
 ]
 
 DATABASES = {}
-CACHES = {"default": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache"}}
+# El refresco guarda hasta 125 municipios; el límite por defecto (300 claves) se queda corto.
+CACHES = {
+    "default": {
+        "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
+        "OPTIONS": {"MAX_ENTRIES": 3000},
+    }
+}
 
 LANGUAGE_CODE = "es-co"
 TIME_ZONE = "America/Bogota"
@@ -72,6 +79,8 @@ CORS_URLS_REGEX = r"^/api/"
 THROTTLE_REQUESTS_PER_MINUTE = 120
 
 HTTP_USER_AGENT = os.environ.get("HTTP_USER_AGENT", "Carriel3D/0.1 (proyecto academico)")
+# Las pruebas nunca consultan Overpass.
+LIVE_REFRESH = os.environ.get("LIVE_REFRESH", "true") == "true" and "test" not in sys.argv
 HTTP_TIMEOUT_SECONDS = 8
 HTTP_RETRIES = 2
 OVERPASS_URL = os.environ.get("OVERPASS_URL", "https://overpass-api.de/api/interpreter")

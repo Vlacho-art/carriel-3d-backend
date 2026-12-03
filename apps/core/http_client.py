@@ -14,7 +14,8 @@ def request(method, url, **kwargs):
     """Devuelve la respuesta 2xx o lanza ApiError para que el servicio use su respaldo."""
     headers = {"User-Agent": settings.HTTP_USER_AGENT, **kwargs.pop("headers", {})}
     kwargs.setdefault("timeout", settings.HTTP_TIMEOUT_SECONDS)
-    for attempt in range(settings.HTTP_RETRIES + 1):
+    retries = kwargs.pop("retries", settings.HTTP_RETRIES)
+    for attempt in range(retries + 1):
         try:
             response = requests.request(method, url, headers=headers, **kwargs)
         except requests.RequestException:
@@ -24,6 +25,6 @@ def request(method, url, **kwargs):
                 return response
             if response.status_code not in RETRY_STATUSES:
                 break
-        if attempt < settings.HTTP_RETRIES:
+        if attempt < retries:
             time.sleep(2**attempt)
     raise ApiError("upstream_unavailable", "El servicio externo no está disponible.", 502)
