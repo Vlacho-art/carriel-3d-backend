@@ -8,5 +8,6 @@ urlpatterns = [
     path("", views.status_page, name="status"),
     path("api/v1/", include("apps.core.urls")),
     path("api/v1/", include("apps.geodata.urls")),
+    path("api/v1/", include("apps.places.urls")),
     re_path(r"^api/", views.api_not_found),
 ]
