@@ -13,22 +13,30 @@ from apps.geodata.services import boundaries
 from apps.places.services import overpass_pois, repository
 
 PAUSE_SECONDS = 15  # uso justo de Overpass
+RETRY_WAITS = (60, 180, 300)  # espera adicional cuando Overpass limita las consultas
 
 
 class Command(BaseCommand):
     help = "Descarga los lugares de Antioquia y guarda el snapshot."
+
+    def fetch(self, item):
+        for wait in (*RETRY_WAITS, None):
+            try:
+                return overpass_pois.fetch_subregion(item["osm_relation"])
+            except (ApiError, ValueError) as error:
+                if wait is None:
+                    raise CommandError(
+                        f"{item['name']}: {error}. No se guarda un snapshot incompleto."
+                    ) from error
+                self.stdout.write(f"{item['name']}: reintento en {wait} s")
+                time.sleep(wait)
 
     def handle(self, *args, **options):
         today = timezone.localdate()
         elements = []
         for number, item in enumerate(boundaries.read_seed()):
             time.sleep(PAUSE_SECONDS if number else 0)
-            try:
-                found = overpass_pois.fetch_subregion(item["osm_relation"])
-            except (ApiError, ValueError) as error:
-                raise CommandError(
-                    f"{item['name']}: {error}. No se guarda un snapshot incompleto."
-                ) from error
+            found = self.fetch(item)
             self.stdout.write(f"{item['name']}: {len(found)} elementos")
             elements.extend(found)
         index = overpass_pois.MunicipalityIndex(boundaries.load_snapshot())

@@ -1,0 +1,44 @@
+# Genera los datos que requieren pandas/scikit-learn (PLAN D-24). No toca develop ni main:
+# deja el resultado en la rama data-build para revisarlo antes de integrarlo.
+name: Generar datos
+
+on:
+  push:
+    branches: [data-build]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Generar lugares y ejecutar pruebas
+        shell: bash
+        run: |
+          set -o pipefail
+          {
+            python manage.py build_places
+            python manage.py test
+          } 2>&1 | tee data/processed/build_report.txt
+      - name: Guardar resultado en data-build
+        if: always() && github.ref == 'refs/heads/data-build'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed
+          git commit -m "data(places): snapshot generado en GitHub Actions" || exit 0
+          git push
