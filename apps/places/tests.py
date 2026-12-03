@@ -169,3 +169,18 @@ class SnapshotTests(SimpleTestCase):
     def test_errors(self):
         self.assertEqual(self.client.get("/api/v1/places/?type=x").status_code, 400)
         self.assertEqual(self.client.get("/api/v1/places/osm:node/0/").status_code, 404)
+
+
+class MapPaginationTests(SimpleTestCase):
+    URL = "/api/v1/places/"
+
+    def test_map_view_returns_every_marker_with_minimum_fields(self):
+        params = {"municipality": "medellin", "view": "map", "page_size": 2000}
+        data = self.client.get(self.URL, params).json()
+        self.assertGreater(data["count"], 100)
+        self.assertEqual(len(data["results"]), min(data["count"], 2000))
+        self.assertNotIn("description", data["results"][0])
+
+    def test_limits_by_view(self):
+        for params in ({"page_size": 101}, {"view": "map", "page_size": 2001}):
+            self.assertEqual(self.client.get(self.URL, params).status_code, 400, params)
