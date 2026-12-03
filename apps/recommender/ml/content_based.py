@@ -37,7 +37,10 @@ def load_model():
 
 
 def ranked(model, query, candidates, reason, limit):
-    """Ordena por similitud y, a igualdad, por información disponible."""
+    """Ordena por similitud más información disponible (0-1 cada una, PLAN D-26).
+
+    Solo con la similitud ganaban los nombres cortos sin datos, a menudo mal etiquetados.
+    """
     if len(candidates) < MIN_CANDIDATES:
         return []
     rows = [model["rows"][p["id"]] for p in candidates]
@@ -45,7 +48,10 @@ def ranked(model, query, candidates, reason, limit):
     scores = (model["matrix"][rows] @ query.T).toarray().ravel()
     order = sorted(
         range(len(candidates)),
-        key=lambda i: (-round(float(scores[i]), 4), -candidates[i]["score"], candidates[i]["id"]),
+        key=lambda i: (
+            -round(float(scores[i]) + candidates[i]["score"] / 100, 4),
+            candidates[i]["id"],
+        ),
     )
     return [
         Recommendation(
