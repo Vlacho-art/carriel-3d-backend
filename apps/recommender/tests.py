@@ -44,6 +44,7 @@ class RecommenderTests(SimpleTestCase):
             self.assertNotEqual(item["place_id"], base["id"])
             self.assertEqual(self.places[item["place_id"]]["place_type"], "attraction")
             self.assertIn(base["name"], item["reason"])
+            self.assertIn("Está en", item["reason"])
 
     def test_invalid_parameters(self):
         self.assertEqual(self.client.get(URL).status_code, 400)

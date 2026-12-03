@@ -65,7 +65,7 @@ def first_sentences(text, limit=220):
     return kept
 
 
-def photo_of(file_name):
+def photo_of(file_name, width=MAX_WIDTH):
     """Datos de licencia en Commons, o None si la foto no es libre o no está allí."""
     answer = get(
         COMMONS,
@@ -74,7 +74,7 @@ def photo_of(file_name):
         titles=f"File:{file_name}",
         prop="imageinfo",
         iiprop="url|extmetadata",
-        iiurlwidth=MAX_WIDTH,
+        iiurlwidth=width,
     ).json()
     page = next(iter(answer["query"]["pages"].values()))
     if "imageinfo" not in page:

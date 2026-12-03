@@ -17,7 +17,6 @@ CATEGORIES = {
     ("tourism", "guest_house"): ("lodging", "Casa de huéspedes", ["relax"]),
     ("tourism", "apartment"): ("lodging", "Apartamento turístico", []),
     ("tourism", "chalet"): ("lodging", "Cabaña", ["relax", "nature"]),
-    ("tourism", "motel"): ("lodging", "Motel", []),
     ("tourism", "camp_site"): ("lodging", "Camping", ["nature", "adventure"]),
     ("tourism", "museum"): ("attraction", "Museo", ["culture"]),
     ("tourism", "gallery"): ("attraction", "Galería", ["culture"]),

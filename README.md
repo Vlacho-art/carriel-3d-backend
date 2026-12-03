@@ -88,3 +88,15 @@ El registro de la ejecución queda en `data/processed/build_report.txt`, solo en
 - `GET /api/v1/places/{id}/reviews/`: reseñas de `data/seed/reviews_seed.json` (hoy vacío). Cada una
   exige `source`; las de ejemplo llevan `is_demo: true` y no entran en el promedio.
 - `GET /api/v1/budget/estimate/?municipality&days&people&level`: estimado sin alojamiento (D-30).
+
+## Destacados y fotos
+
+- `python manage.py build_featured` usa SerpApi (`SERPAPI_API_KEY` en `.env`) y guarda
+  `data/processed/featured.json`. Cada respuesta queda en `data/cache/serpapi/`; repetir la carga con
+  las mismas fechas (`--check-in`) no gasta cuota. Tope: `--max-new` (20).
+- `python manage.py build_photos` guarda en `data/processed/photos.json` las fotos libres enlazadas
+  desde OpenStreetMap.
+- `GET /api/v1/featured/?subregion=<id>` y `GET /api/v1/photos/<clave>/`.
+- De Google solo se publican hechos (nombre, calificación, reseñas, precio); sin textos, fotos ni enlaces.
+- Render no necesita la clave: usa los JSON ya generados.
+
