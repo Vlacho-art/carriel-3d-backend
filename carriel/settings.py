@@ -21,7 +21,13 @@ ALLOWED_HOSTS = env_list("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1")
 if os.environ.get("RENDER_EXTERNAL_HOSTNAME"):
     ALLOWED_HOSTS.append(os.environ["RENDER_EXTERNAL_HOSTNAME"])
 
-INSTALLED_APPS = ["django.contrib.staticfiles", "corsheaders", "apps.core", "apps.geodata"]
+INSTALLED_APPS = [
+    "django.contrib.staticfiles",
+    "corsheaders",
+    "apps.core",
+    "apps.geodata",
+    "apps.places",
+]
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
