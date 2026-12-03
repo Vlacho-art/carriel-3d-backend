@@ -1,0 +1,880 @@
+{
+ "as_of": "2026-12-02",
+ "notes": {
+  "abejorral": {
+   "title": "Abejorral",
+   "extract": "Abejorral es un municipio de Colombia, localizado en la subregión oriente del departamento de Antioquia. Limita por el norte con los municipios de Montebello, La Ceja, El Carmen de Viboral y La Unión, por el este con el municipio de Sonsón, por el sur con el departamento de Caldas y por el oeste con los municipios de Santa Bárbara y Montebello. Su cabecera dista a 86 kilómetros de Medellín, capital del departamento de Antioquia y a 64 kilómetros del aeropuerto internacional José María Córdova.",
+   "source_url": "https://es.wikipedia.org/wiki/Abejorral",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "abriaqui": {
+   "title": "Abriaquí",
+   "extract": "Abriaquí es un municipio de Colombia ubicado en la subregión Occidente del departamento de Antioquia. Limita por el norte con los municipios de Frontino y Cañasgordas, por el este con los municipios de Giraldo y Santa Fe de Antioquia, por el sur con los municipios de Caicedo y Urrao, y por el oeste con los municipios de Urrao y Frontino.",
+   "source_url": "https://es.wikipedia.org/wiki/Abriaqu%C3%AD",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "alejandria": {
+   "title": "Alejandría (Antioquia)",
+   "extract": "Alejandría es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia en el conjunto de municipios de la zona de embalses. Su cabecera se encuentra ubicada a una distancia de 90 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 149 km². Es también conocida con el apelativo de La Perla del Nare en homenaje al río que atraviesa su valle.",
+   "source_url": "https://es.wikipedia.org/wiki/Alejandr%C3%ADa_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "amaga": {
+   "title": "Amagá",
+   "extract": "Amagá es un municipio de la República de Colombia, situado en la subregión Suroeste del departamento de Antioquia. Limita al norte con al municipio de Angelópolis, al sur con los municipios de Fredonia y Venecia, al oriente con el municipio de Caldas y al occidente con el municipio de Titiribí. Su cabecera municipal está a 36 km de Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/Amag%C3%A1",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "amalfi": {
+   "title": "Amalfi (Antioquia)",
+   "extract": "Amalfi es un municipio andino de Colombia, ubicado en la parte septentrional de la Cordillera Central, en la subregión del Nordeste antioqueño, en el departamento de Antioquia. Limita al norte con Anorí y Segovia, al este con Segovia, Remedios y Vegachí, al sur con Vegachí, Yalí, Yolombó y Gómez Plata, y al oeste con Guadalupe y Anorí.",
+   "source_url": "https://es.wikipedia.org/wiki/Amalfi_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "andes": {
+   "title": "Andes (Antioquia)",
+   "extract": "Andes es un municipio del Suroeste antioqueño, situado en la cordillera Occidental de los Andes Colombianos; en el extremo suroccidental del departamento de Antioquia, a los 5°39′29″ de latitud norte y 75° 52' 50″ de longitud oeste. Está ubicado a 1.350 m s. n. m., su temperatura media es de 22 °C, su precipitación media anual es de 2.092 mm y su población, según el PBOT del año 2012 es de 40.668 hab. Su cabecera dista 117 km de la ciudad de Medellín, capital del departamento de Antioquia y posee una extensión de 403,42 km². Andes es célebre por ser la cuna del escritor, filósofo y periodista antioqueño Gonzalo Arango, fundador del movimiento nadaista, del escritor Juan de Dios \"El Indio\" Uribe, y de la humorista de Sábados felices María Auxilio Vélez.",
+   "source_url": "https://es.wikipedia.org/wiki/Andes_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "angelopolis": {
+   "title": "Angelópolis",
+   "extract": "Angelópolis es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con los municipios de Armenia, Heliconia y Medellín, por el este con los municipios de La Estrella y Caldas, por el sur con el municipio de Amagá y por el oeste con los municipios de Titiribí y Armenia. Su cabecera dista 48 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 86 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Angel%C3%B3polis",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "angostura": {
+   "title": "Angostura (Antioquia)",
+   "extract": "Angostura es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Limita por el norte con los municipios de Yarumal y Campamento, por el este con los municipios de Anorí y Guadalupe, por el sur con los municipios de Carolina del Príncipe y Santa Rosa de Osos y por el oeste con el municipio de Yarumal.",
+   "source_url": "https://es.wikipedia.org/wiki/Angostura_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "anori": {
+   "title": "Anorí",
+   "extract": "Anorí es un municipio colombiano situado en la subregión Nordeste del departamento de Antioquia. Limita por el norte con los municipios de Tarazá, Cáceres y Zaragoza, por el este con los municipios de Zaragoza, Segovia y Amalfi, por el sur con los municipios de Amalfi, Guadalupe, Angostura y Campamento, y por el oeste con los municipios de Campamento, Yarumal, Valdivia y Tarazá.",
+   "source_url": "https://es.wikipedia.org/wiki/Anor%C3%AD",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "anza": {
+   "title": "Anzá",
+   "extract": "Anzá es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita al norte con los municipios de Caicedo y Santa Fe de Antioquia, al este con el municipio de Ebéjico, al sur con los municipios de Armenia y Betulia y al oeste con los municipios de Urrao y Caicedo. Su cabecera municipal está a 83 kilómetros de la ciudad de Medellín, capital del Departamento, y posee una extensión de 253 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Anz%C3%A1",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "apartado": {
+   "title": "Apartadó",
+   "extract": "Apartadó es un municipio de Colombia, ubicado en la subregión de Urabá en el departamento de Antioquia, siendo el municipio más poblado de dicha región. Limita por el norte el puerto y distrito de Turbo, además su cabecera municipal está a 292 kilómetros de la capital departamental, Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/Apartad%C3%B3",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "arboletes": {
+   "title": "Arboletes",
+   "extract": "Arboletes es un municipio de Colombia, localizado en la región de Urabá en el departamento de Antioquia. En límites con el Departamento de Córdoba. Su cabecera municipal está a orillas del mar Caribe, esta dista a 472 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia.",
+   "source_url": "https://es.wikipedia.org/wiki/Arboletes",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "argelia": {
+   "title": "Argelia (Antioquia)",
+   "extract": "Argelia es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte y el oeste con el municipio de Sonsón, y por el sur con los municipios de Nariño y Samaná. Su cabecera dista de 146 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. Tiene una extensión de 257 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Argelia_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "armenia": {
+   "title": "Armenia Mantequilla",
+   "extract": "Armenia Mantequilla es un municipio de Colombia localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con los municipios de Ebéjico, Anza y Heliconia; por el este con los municipios de Heliconia y Angelópolis; por el sur con Angelópolis y Titiribí, y por el oeste con Concordia y Betulia. Su cabecera municipal está a 51 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia, posee una extensión de 110 kilómetros cuadrados y está a una altitud de 1800 metros.",
+   "source_url": "https://es.wikipedia.org/wiki/Armenia_Mantequilla",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "barbosa": {
+   "title": "Barbosa (Antioquia)",
+   "extract": "Barbosa es un municipio de Colombia, ubicado en el departamento de Antioquia. Limita por el norte con el municipio de Donmatías, por el este con los municipios de Santo Domingo, Concepción y San Vicente, y por el oeste con los municipios de Girardota y Donmatías. Cuenta con dos corregimientos: El Hatillo y Popalito.",
+   "source_url": "https://es.wikipedia.org/wiki/Barbosa_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "bello": {
+   "title": "Bello (Antioquia)",
+   "extract": "Bello es un municipio colombiano, ubicado al norte del área metropolitana del Valle de Aburrá,, su área urbana está conurbada con la ciudad de Medellín. A su vez, el municipio limita con San Pedro de los Milagros al norte y al occidente con San Jerónimo.",
+   "source_url": "https://es.wikipedia.org/wiki/Bello_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "belmira": {
+   "title": "Belmira",
+   "extract": "Belmira es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Limita por el norte con los municipios de San José de la Montaña y Santa Rosa de Osos, por el este con los municipios de Santa Rosa de Osos y Entrerríos, por el sur con los municipios de San Pedro de los Milagros y San Jerónimo y por el oeste con los municipios de Sopetrán, Olaya y Liborina.",
+   "source_url": "https://es.wikipedia.org/wiki/Belmira",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "betania": {
+   "title": "Betania (Antioquia)",
+   "extract": "Betania es un municipio de Colombia, localizado en la subregión suroeste del departamento de Antioquia. Limita por el norte con los municipios de Bolívar e Hispania, por el este con los municipios de Hispania y Andes, por el sur nuevamente con Andes y por el oeste con el departamento del Chocó. La cabecera municipal dista 125 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. Este municipio posee una extensión de 168 km² y una altura de 1.550 m s. n. m..",
+   "source_url": "https://es.wikipedia.org/wiki/Betania_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "betulia": {
+   "title": "Betulia (Antioquia)",
+   "extract": "Betulia es un municipio de Colombia localizado en la subregión suroeste del departamento de Antioquia. Limita por el norte con los municipios de Urrao y Anzá, por el este con el municipio de Armenia, por el sur con los municipios de Concordia y Salgar, y por el oeste con el municipio de Urrao. Su cabecera dista 131 km de la ciudad de Medellín, capital del departamento de Antioquia, posee una extensión de 252 km² y una altitud de 1600 m s. n. m.",
+   "source_url": "https://es.wikipedia.org/wiki/Betulia_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "briceno": {
+   "title": "Briceño (Antioquia)",
+   "extract": "Briceño es un municipio de Colombia, ubicado en la subregión Norte del departamento de Antioquia. Limita por el norte con el municipio de Ituango, por el este con los municipios de Valdivia y Yarumal, por el sur con el municipio de Yarumal y por el oeste con los municipios de Toledo e Ituango.",
+   "source_url": "https://es.wikipedia.org/wiki/Brice%C3%B1o_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "buritica": {
+   "title": "Buriticá",
+   "extract": "Buriticá es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el oeste con el municipio de Cañasgordas, por el sur con los municipios de Giraldo y Santafé de Antioquia, por el norte con el municipio de Peque, y por el oriente con los municipios de Sabanalarga y Liborina. Su cabecera dista 93 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia, y el municipio posee una extensión de 364 kilómetros cuadrados, y una altitud de 1.625 metros.",
+   "source_url": "https://es.wikipedia.org/wiki/Buritic%C3%A1",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "caceres": {
+   "title": "Cáceres (Antioquia)",
+   "extract": "Cáceres es un municipio de Colombia, localizado en la subregión del Bajo Cauca del departamento de Antioquia. Limita por el norte con el departamento de Córdoba y el municipio de Caucasia, por el este con los municipios de Caucasia y Zaragoza, por el sur con los municipios de Anorí y Tarazá y por el oeste con Tarazá y el departamento de Córdoba. Su cabecera está a 230 kilómetros de Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/C%C3%A1ceres_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "caicedo": {
+   "title": "Caicedo",
+   "extract": "Caicedo es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con los municipios de Abriaquí y Santa Fe de Antioquia, por el este con los municipios de Santa Fe de Antioquia y Anzá, por el sur con los municipios de Anzá y Urrao y por el oeste con Urrao. Su cabecera dista 100 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia, por la vía Santa Fe de Antioquia. El municipio posee una extensión de 224 kilómetros cuadrados. El gentilicio de sus gentes es caicedeño. A este municipio también se le conoce con los apelativos de: reserva hídrica de occidente.",
+   "source_url": "https://es.wikipedia.org/wiki/Caicedo",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "caldas": {
+   "title": "Caldas (Antioquia)",
+   "extract": "Caldas es un municipio de Colombia, que está ubicado en el área metropolitana del Valle de Aburrá, en el departamento de Antioquia. Limita por el norte con los municipios de La Estrella, Sabaneta y Envigado, por el este con el municipio de El Retiro, por el sur con los municipios de Santa Bárbara y Fredonia, y por el oeste con los municipios de Amagá y Angelópolis.",
+   "source_url": "https://es.wikipedia.org/wiki/Caldas_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "campamento": {
+   "title": "Campamento (Antioquia)",
+   "extract": "Campamento es un municipio de Colombia, situado en la subregión Norte del departamento de Antioquia. Limita por el norte con los municipios de Yarumal y Anorí, por el este con Anorí, por el sur con el municipio de Angostura, y por el oeste con Yarumal y está ubicado a unos 1.703 M.S.N.M aproximadamente.",
+   "source_url": "https://es.wikipedia.org/wiki/Campamento_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "canasgordas": {
+   "title": "Cañasgordas",
+   "extract": "Cañasgordas es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con los municipios de Uramita y Peque, por el sur con el municipio de Giraldo, por el oriente con el municipio de Buriticá y por el occidente con los municipios de Abriaquí y Frontino. Su temperatura media es de 20 °C. Su cabecera municipal \nestá a 133 kilómetros de la ciudad de Medellín, capital del departamento, y posee una extensión de 391 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Ca%C3%B1asgordas",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "caracoli": {
+   "title": "Caracolí (Antioquia)",
+   "extract": "Caracolí es un municipio de Colombia, localizado en la subregión denominada Magdalena Medio en el departamento de Antioquia. Limita por el norte con los municipios de Maceo y Puerto Berrío, por el este con el municipio de Puerto Berrío, por el sur con los municipios de Puerto Nare y San Carlos, y por el oeste con el municipio de San Roque.",
+   "source_url": "https://es.wikipedia.org/wiki/Caracol%C3%AD_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "caramanta": {
+   "title": "Caramanta",
+   "extract": "Caramanta es un municipio de Antioquia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con el municipio de Valparaíso, por el este y el sur con el departamento de Caldas, y por el oeste con el departamento de Caldas y con el municipio de Támesis. Caramanta dista 118 kilómetros de la ciudad de Medellín, capital de Antioquia. Posee una extensión de 82 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Caramanta",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "carepa": {
+   "title": "Carepa",
+   "extract": "Carepa es un municipio de Colombia, localizado en la subregión de Urabá en el departamento de Antioquia. Limita por el norte con el municipio de Apartadó, por el este con el departamento de Córdoba, por el sur con el municipio de Chigorodó y por el oeste con el municipio de Turbo. Su cabecera dista 275 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. Su extensión es de 380 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Carepa",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "carolina-del-principe": {
+   "title": "Carolina del Príncipe",
+   "extract": "Carolina del Príncipe es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Limita por el norte con los municipios de Angostura y Guadalupe, por el este con el municipio de Gómez Plata, y por el oeste con los municipios de Santa Rosa de Osos y Angostura. Su cabecera dista 102 kilómetros de la ciudad de Medellín, capital de Antioquia.",
+   "source_url": "https://es.wikipedia.org/wiki/Carolina_del_Pr%C3%ADncipe",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "caucasia": {
+   "title": "Caucasia",
+   "extract": "Caucasia es un municipio colombiano localizado en la subregión del Bajo Cauca del departamento de Antioquia. Es denominada la Capital del Bajo Cauca por ser el principal centro urbano y comercial de la subregión. Limita por el norte con el departamento de Córdoba, por el este con los municipios antioqueños de Nechí y El Bagre, por el sur con el municipio de Zaragoza, y por el oeste con el municipio de Cáceres.",
+   "source_url": "https://es.wikipedia.org/wiki/Caucasia",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "chigorodo": {
+   "title": "Chigorodó",
+   "extract": "Chigorodó es un municipio de Colombia, localizado en la subregión de Urabá en el departamento de Antioquia. Limita por el norte con el municipio de Carepa, por el este con el departamento de Córdoba, por el sur con los municipios de Mutatá y Turbo y por el oeste con el municipio de Turbo. Su cabecera dista 306 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. Su extensión es de 685 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Chigorod%C3%B3",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "cisneros": {
+   "title": "Cisneros (Antioquia)",
+   "extract": "Cisneros es un municipio de Colombia, ubicado en el departamento de Antioquia. Se localiza en la subregión del Nordeste y limita al norte con el municipio de Yolombó, al este con los municipios de Yolombó y Santo Domingo, y al sur con Santo Domingo.",
+   "source_url": "https://es.wikipedia.org/wiki/Cisneros_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "ciudad-bolivar": {
+   "title": "Ciudad Bolívar (Antioquia)",
+   "extract": "Ciudad Bolívar, también llamado Bolívar, es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Su cabecera municipal se encuentra a unos 104 km (aprox) de Medellín, capital del departamento.",
+   "source_url": "https://es.wikipedia.org/wiki/Ciudad_Bol%C3%ADvar_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "cocorna": {
+   "title": "Cocorná",
+   "extract": "Cocorná es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el Norte con los municipios de El Santuario y Granada, por el este con los municipios de Granada, San Luis y San Francisco, por el sur con los municipios de Sonsón y Carmen de Viboral y por el oeste con el municipio del Carmen de Viboral. Su cabecera dista 80 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 211 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Cocorn%C3%A1",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "concepcion": {
+   "title": "Concepción (Antioquia)",
+   "extract": "Concepción es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de Barbosa y Santo Domingo, por el este con los municipios de Santo Domingo y Alejandría, por el Sur con los municipios de El Peñol y San Vicente Ferrer, y por el oeste con los municipios de San Vicente y Barbosa. Su cabecera dista 75 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 167 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Concepci%C3%B3n_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "concordia": {
+   "title": "Concordia (Antioquia)",
+   "extract": "Concordia es un municipio de Colombia, localizado en la subregión suroeste del departamento de Antioquia. Limita por el norte con el municipio de Betulia, por el oriente con los municipios de Armenia\"Mantequilla\", Titiribí y Venecia, por el sur con Salgar y Venecia y por el occidente con Salgar. Su cabecera dista a 95 kilómetros, por vía pavimentada, de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 234 kilómetros cuadrados, y una altura sobre el nivel del mar en la cabecera municipal de 2000 m.",
+   "source_url": "https://es.wikipedia.org/wiki/Concordia_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "copacabana": {
+   "title": "Copacabana (Antioquia)",
+   "extract": "Copacabana es un municipio de Colombia ubicado en el Valle de Aburrá, en el departamento de Antioquia. Limita al sur con Guarne, al oriente con Girardota, al norte con San Pedro de los Milagros y al occidente con Bello. Su cabecera municipal está situada a 18 kilómetros de Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/Copacabana_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "dabeiba": {
+   "title": "Dabeiba",
+   "extract": "Dabeiba es un municipio de Colombia, localizado del departamento de Antioquia. Es conocido como \"La Puerta del Urabá\". Limita por el norte con los municipios de Mutatá e Ituango, por el este con los municipios de Ituango, Peque y Uramita, por el sur con los municipios de Uramita y Frontino y por el oeste con los municipios de Murindó y Mutatá. Su cabecera dista 183 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 1883 km². La batalla de Dabeiba fue librada en este municipio en octubre del 2000.",
+   "source_url": "https://es.wikipedia.org/wiki/Dabeiba",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "donmatias": {
+   "title": "Donmatías",
+   "extract": "Donmatías es un municipio colombiano ubicado en el departamento de Antioquia. Limita por el norte con el municipio de Santa Rosa de Osos, por el este con los municipios de Santa Rosa de Osos y Santo Domingo, por el sur con el municipio de Barbosa, y por el oeste con el municipio de San Pedro de los Milagros.",
+   "source_url": "https://es.wikipedia.org/wiki/Donmat%C3%ADas",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "ebejico": {
+   "title": "Ebéjico",
+   "extract": "Ebéjico es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia, Limita por el norte con los municipios de Santa Fe de Antioquia, Sopetrán y San Jerónimo, por el este con los municipios de San Jerónimo y Medellín, por el sur con los municipios de Heliconia y Armenia y por el oeste con el municipio de Anzá. Su cabecera está a una distancia de 42 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. Su extensión es de 235 kilómetros cuadrados. La principal vía de acceso al municipio es por medio del túnel de occidente Luis Fernando Gómez Martínez que conecta con el Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/Eb%C3%A9jico",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "el-bagre": {
+   "title": "El Bagre",
+   "extract": "El Bagre es un municipio de Colombia, localizado en la subregión del Bajo Cauca del departamento de Antioquia. Limita por el norte con el departamento de Bolívar, por el sur con los municipios de Segovia y Zaragoza, y por el oeste con los municipios de Zaragoza, Caucasia y Nechí.",
+   "source_url": "https://es.wikipedia.org/wiki/El_Bagre",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "el-carmen-de-viboral": {
+   "title": "El Carmen de Viboral",
+   "extract": "El Carmen de Viboral es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. El Carmen de Viboral es conocido como la Cuna de la Cerámica Artesanal por su tradición ceramista con reconocimiento internacional.",
+   "source_url": "https://es.wikipedia.org/wiki/El_Carmen_de_Viboral",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "el-penol": {
+   "title": "El Peñol (Antioquia)",
+   "extract": "El Peñol es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con el municipio de Concepción; por el nororiente con el municipio de Alejandría; por el occidente con los municipios de San Vicente, El Santuario y Marinilla; por el sur, con el municipio de Granada, y por el oriente con el municipio de Guatapé. Toda la macrorregión donde se localiza este municipio de El Peñol es conocida como \"El Oriente Antioqueño\"",
+   "source_url": "https://es.wikipedia.org/wiki/El_Pe%C3%B1ol_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "el-retiro": {
+   "title": "El Retiro (Antioquia)",
+   "extract": "El Retiro es un municipio de Colombia, situado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de Envigado y Rionegro, por el este con los municipios de Rionegro y La Ceja, por el sur con La Ceja y Montebello y por el oeste con los municipios de Santa Bárbara, Caldas y Envigado. Conocida inicialmente como \"El Guarzo\", de ahí el gentilicio de sus habitantes. Su cabecera municipal está a 28 kilómetros de Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/El_Retiro_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "el-santuario": {
+   "title": "El Santuario",
+   "extract": "El Santuario es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de Marinilla y El Peñol, por el este con el municipio de Granada, por el sur con los municipios de Cocorná y El Carmen de Viboral, y por el oeste con el municipio de Marinilla. Está a 57 kilómetros de la capital de Antioquia, Medellín, este municipio es llamado también como: la legumbreria de Antioquia, por sus cultivos extensivos de papá, frijol entre otros con una población aproximada a 40.000 habitantes",
+   "source_url": "https://es.wikipedia.org/wiki/El_Santuario",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "entrerrios": {
+   "title": "Entrerríos",
+   "extract": "Entrerríos es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Limita por el norte con los municipio de Santa Rosa de Osos, por el este con Donmatías, por el sur con el municipio de San Pedro de los Milagros y por el oeste con Belmira. Este municipio cuenta con una serie de características que lo catalogan como uno de los municipios con mejor calidad de vida en Antioquia.",
+   "source_url": "https://es.wikipedia.org/wiki/Entrerr%C3%ADos",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "envigado": {
+   "title": "Envigado",
+   "extract": "Envigado es un municipio de Colombia ubicado en el sur del valle de Aburrá del departamento de Antioquia. Su área urbana está conurbada con la ciudad de Medellín. Limita por el este con los municipios de Rionegro y El Retiro, por el sur con los municipios de El Retiro y Caldas, y por el oeste con los municipios de Sabaneta e Itagüí.",
+   "source_url": "https://es.wikipedia.org/wiki/Envigado",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "fredonia": {
+   "title": "Fredonia (Colombia)",
+   "extract": "Fredonia es un municipio colombiano ubicado en el departamento de Antioquia. Forma parte de la subregión Suroeste. Limita al norte con los municipios de Venecia, Amagá y Caldas, al oriente con Santa Bárbara, al occidente con Tarso y Jericó y al sur con Támesis, Valparaíso y La Pintada.",
+   "source_url": "https://es.wikipedia.org/wiki/Fredonia_(Colombia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "frontino": {
+   "title": "Frontino (Antioquia)",
+   "extract": "Frontino municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita con los municipios de Uramita, Dabeiba, Murindó, Vigía del Fuerte, Urrao, Abriaquí y Cañasgordas. Su cabecera municipal está a 172 kilómetros de Medellín; distancia que recientemente ha sido acortada en 26 kilómetros con la inauguración del Túnel de Occidente.",
+   "source_url": "https://es.wikipedia.org/wiki/Frontino_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "giraldo": {
+   "title": "Giraldo",
+   "extract": "Giraldo es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con los municipios de Cañasgordas y Buriticá, por el sur con el municipio de Santa Fe de Antioquia y por el oeste con los municipios de Abriaquí y Cañasgordas. Su cabecera dista 127 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. Posee una extensión de 96 kilómetros cuadrados y una altitud de 1950 metros.",
+   "source_url": "https://es.wikipedia.org/wiki/Giraldo",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "girardota": {
+   "title": "Girardota",
+   "extract": "Girardota es un municipio de Colombia, ubicado en el Valle de Aburrá del departamento de Antioquia. Limita por el norte con los municipios de San Pedro de los Milagros y Donmatías, por el este con los municipios de Barbosa y San Vicente, por el sur con los municipios de Barbosa y Guarne, y por el oeste con el municipio de Copacabana.",
+   "source_url": "https://es.wikipedia.org/wiki/Girardota",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "gomez-plata": {
+   "title": "Gómez Plata",
+   "extract": "Gómez Plata es un municipio colombiano ubicado en el departamento de Antioquia. Forma parte de la subregión del Norte antioqueño. Limita al norte con Guadalupe y Amalfi, al este con Yolombó, al sur con Yolombó y Santa Rosa de Osos, y al oeste con Santa Rosa de Osos y Carolina del Príncipe.",
+   "source_url": "https://es.wikipedia.org/wiki/G%C3%B3mez_Plata",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "granada": {
+   "title": "Granada (Antioquia)",
+   "extract": "Granada es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de Guatapé y San Carlos, por el este con los municipios de San Carlos y San Luis, por el sur con el municipio de Cocorná, y por el oeste con el municipio de Santuario.",
+   "source_url": "https://es.wikipedia.org/wiki/Granada_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "guadalupe": {
+   "title": "Guadalupe (Antioquia)",
+   "extract": "Guadalupe es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Limita por el norte con los municipios de Angostura y Anorí, por el este con los municipios de Amalfi y Gómez Plata, por el sur con los municipios de Gómez Plata y Carolina del Príncipe y por el oeste con el municipio de Angostura.",
+   "source_url": "https://es.wikipedia.org/wiki/Guadalupe_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "guarne": {
+   "title": "Guarne",
+   "extract": "Guarne es un municipio de Colombia, localizado en la subregión del Oriente antioqueño, en el departamento de Antioquia. Limita al norte con Copacabana, Girardota y San Vicente; al este con San Vicente; al sur con Rionegro; y al oeste con Medellín y Bello. Su cabecera municipal se encuentra a unos 25 kilómetros de Medellín, capital del departamento.",
+   "source_url": "https://es.wikipedia.org/wiki/Guarne",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "guatape": {
+   "title": "Guatapé",
+   "extract": "Guatapé es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con el municipio de Alejandría y Concepción, por el este con los municipios de San Rafael y San Carlos, por el sur con los municipios de Granada y El Peñol y por el Oeste con El Peñol. Su cabecera dista 79 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 76 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Guatap%C3%A9",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "heliconia": {
+   "title": "Heliconia (Antioquia)",
+   "extract": "Heliconia es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con el municipio de Ebéjico, por el este con el municipio de Medellín, por el sur con los municipios de Angelópolis y Armenia y por el oeste con Armenia y Ebéjico. Su cabecera dista 41 kilómetros de la ciudad de Medellín, capital de Antioquia. El municipio posee una extensión de 117 kilómetros cuadrados, y una altitud de 1140 metros.",
+   "source_url": "https://es.wikipedia.org/wiki/Heliconia_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "hispania": {
+   "title": "Hispania (Antioquia)",
+   "extract": "Hispania es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con los municipios de Bolívar y Pueblorrico, por el este con el municipio de Pueblorrico, por el sur con los municipios de Andes y Betania y por el oeste con los municipios de Betania y Bolívar. Su cabecera dista 90 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia/, aproximadamente a 2 horas de distancia. El municipio posee una extensión de 58 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Hispania_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "itagui": {
+   "title": "Itagüí",
+   "extract": "Itagüí es un municipio colombiano ubicado en el sur del Valle de Aburrá en el departamento de Antioquia. Este forma parte de la denominada Área metropolitana del Valle de Aburrá y está conurbado con la ciudad de Medellín. Limita por el este con los municipios de Medellín y Envigado, por el sur con los municipios de Envigado, Sabaneta y La Estrella, y por el oeste con los municipios de La Estrella y Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/Itag%C3%BC%C3%AD",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "ituango": {
+   "title": "Ituango",
+   "extract": "Ituango es un municipio de Colombia ubicado en la subregión Norte del departamento de Antioquia. Su economía se basa principalmente en la cosecha del café y la caña de azúcar.Su cabecera municipal está a 195 kilómetros de Medellín, la capital Antioqueña. Limita al norte con el municipio de Tarazá y el departamento de Córdoba; al este con Valdivia; al sur con Briceño, Toledo y Peque; y al oeste con Dabeiba y Mutatá. Dentro de su jurisdicción, en límites con el municipio de Briceño, se sitúa la hidroeléctrica Hidroituango.",
+   "source_url": "https://es.wikipedia.org/wiki/Ituango",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "jardin": {
+   "title": "Jardín (Antioquia)",
+   "extract": "Jardín es un municipio colombiano ubicado en el departamento de Antioquia. Se sitúa a 134 kilómetros de Medellín, la capital del departamento. Posee una extensión de 230 kilómetros cuadrados. Hace parte de la Red de pueblos patrimonio de Colombia.",
+   "source_url": "https://es.wikipedia.org/wiki/Jard%C3%ADn_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "jerico": {
+   "title": "Jericó (Antioquia)",
+   "extract": "Jericó es un municipio de Colombia, situado en la subregión suroeste del departamento de Antioquia. Hace parte de la Red de pueblos patrimonio de Colombia.",
+   "source_url": "https://es.wikipedia.org/wiki/Jeric%C3%B3_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "la-ceja": {
+   "title": "La Ceja (Antioquia)",
+   "extract": "La Ceja del Tambo, también conocida como La Ceja, es un municipio colombiano, ubicado en el departamento de Antioquia. Forma parte de la subregión Oriente. Limita al norte con los municipios de Rionegro y El Carmen de Viboral, al oriente con el municipio de La Unión, al occidente con los municipios de Montebello y El Retiro y al sur con el municipio de Abejorral. Su cabecera municipal está a 41 kilómetros de Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/La_Ceja_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "la-estrella": {
+   "title": "La Estrella (Antioquia)",
+   "extract": "La Estrella, oficialmente Nuestra Señora del Rosario de La Estrella, es un municipio de Colombia ubicado en el Valle de Aburrá, en el departamento de Antioquia. Limita al norte con Medellín e Itagüí, al oriente con Itagüí y Sabaneta, al sur con Caldas y al occidente con Angelópolis.",
+   "source_url": "https://es.wikipedia.org/wiki/La_Estrella_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "la-pintada": {
+   "title": "La Pintada (Antioquia)",
+   "extract": "La Pintada es un municipio de la República de Colombia, situado en la subregión Suroeste del departamento de Antioquia. Limita al norte con los municipios de Fredonia y Santa Bárbara, por el oriente limita también con el municipio de Santa Bárbara; por el sur a su vez con el municipio de Valparaíso y con Aguadas (Caldas); y por el occidente con los municipios de Valparaíso y Fredonia.",
+   "source_url": "https://es.wikipedia.org/wiki/La_Pintada_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "la-union": {
+   "title": "La Unión (Antioquia)",
+   "extract": "La Unión es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de La Ceja y El Carmen de Viboral, por el este con El Carmen de Viboral, por el sur con el municipio de Abejorral, y por el oeste con el municipio de La Ceja. Su cabecera dista 57 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 198 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/La_Uni%C3%B3n_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "liborina": {
+   "title": "Liborina",
+   "extract": "Liborina es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con los municipios de Sabanalarga, San Andrés de Cuerquia y San José de la Montaña; por el este con los municipios de San José de la Montaña y Belmira, por el sur con el municipio de Santa Fe de Antioquia y Olaya, y por el oeste con el municipio de Buriticá. Su cabecera dista 80 kilómetros vía Sopetrán y 77 kilómetros vía Santa Fe de Antioquia, de la ciudad de Medellín, capital del departamento de Antioquia. Tiene una extensión de 217 kilómetros cuadrados.\nSe comunica por carretera con los municipios de Sabanalarga, San José de la Montaña, Belmira, Olaya y Buriticá.",
+   "source_url": "https://es.wikipedia.org/wiki/Liborina",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "maceo": {
+   "title": "Maceo",
+   "extract": "Maceo es un municipio de Colombia, localizado en la subregión del Magdalena Medio, en el departamento de Antioquia. Limita por el norte con el municipio de Yolombó, por el este con el municipio de Puerto Berrío, por el sur con los municipios de Puerto Berrío y Caracolí, y por el oeste con los municipios de San Roque y Yolombó.",
+   "source_url": "https://es.wikipedia.org/wiki/Maceo",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "marinilla": {
+   "title": "Marinilla",
+   "extract": "Marinilla es un municipio colombiano ubicado en el departamento de Antioquia y es uno de los 9 municipios que conforman el altiplano del oriente. Limita por el norte con el municipio de San Vicente, por el este con El Peñol, por el sur con El Santuario y por el oeste con los municipios de El Carmen de Viboral y Rionegro. Se sitúa a 47 kilómetros de Medellín.",
+   "source_url": "https://es.wikipedia.org/wiki/Marinilla",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "medellin": {
+   "title": "Medellín",
+   "extract": "Medellín, oficialmente Medellín, Distrito Especial de Ciencia, Tecnología e Innovación, es la capital del departamento de Antioquia, Colombia. Está ubicada en la parte más ancha de la región natural conocida como Valle de Aburrá, en la cordillera central de los Andes. Se extiende por ambas orillas del río Medellín, que la atraviesa de sur a norte, y es el municipio principal del área metropolitana del Valle de Aburrá. Es la ciudad más poblada del departamento y la segunda más poblada del país después de Bogotá. Este municipio fue declarado distrito especial de ciencia, tecnología e innovación por el Acto Legislativo n.º 01 de 2021 y los artículos 328 y 356 de la Constitución Política e instrumentalizado por la ley 2286 de 2023.",
+   "source_url": "https://es.wikipedia.org/wiki/Medell%C3%ADn",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "montebello": {
+   "title": "Montebello (Antioquia)",
+   "extract": "Montebello es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita al norte con el municipio de El Retiro, por el occidente con el municipio de Santa Bárbara, por el sur con el municipio de Abejorral y por el oriente con los municipios de La Ceja y El Retiro.",
+   "source_url": "https://es.wikipedia.org/wiki/Montebello_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "murindo": {
+   "title": "Murindó",
+   "extract": "Murindó es un municipio de Colombia, localizado en la subregión de Urabá en el departamento de Antioquia. Limita por el norte con Riosucio chocó, por el este con los municipios de Dabeiba y Frontino, por el sur con el municipio de Vigía del Fuerte y por el oeste con el municipio de Vigía del Fuerte. Dista 310 km de Medellín, la capital departamental. Tiene una extensión de 1.349 kilómetros cuadrados y se encuentra tan sólo a 25 metros sobre el nivel del mar. Es un municipio que no cuenta con acueducto y alcantarillado público, por consecuente deben buscar agua en los ríos y piscinas naturales cercanas.",
+   "source_url": "https://es.wikipedia.org/wiki/Murind%C3%B3",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "mutata": {
+   "title": "Mutatá",
+   "extract": "Mutatá es un municipio de Colombia, localizado en la subregión de Urabá, en el departamento de Antioquia. Limita por el norte con los municipios de Turbo y Chigorodó, por el este con el departamento de Córdoba y el municipio de Ituango, por el sur con el municipio de Dabeiba y por el oeste con el departamento del Chocó. Dista 270 km de la capital Medellín y tiene una extensión de 1.108 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Mutat%C3%A1",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "narino": {
+   "title": "Nariño (Antioquia)",
+   "extract": "Nariño es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de Sonsón y Argelia, por el este y sur con el departamento de Caldas y por el oeste con el municipio de Sonsón.",
+   "source_url": "https://es.wikipedia.org/wiki/Nari%C3%B1o_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "nechi": {
+   "title": "Nechí",
+   "extract": "Nechí es un municipio de Colombia, localizado en la subregión del Bajo Cauca del departamento de Antioquia y de la ecoregión de La Mojana ubicada en zona fisiográfica de la Depresión momposina.",
+   "source_url": "https://es.wikipedia.org/wiki/Nech%C3%AD",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "necocli": {
+   "title": "Necoclí",
+   "extract": "Necoclí es uno de los once municipios que forman parte de la subregión de Urabá, localizado en el departamento de Antioquia, Colombia. Limita por el norte con el mar Caribe y con el municipio de San Juan de Urabá, por el este con el municipio de Arboletes, por el sur con el distrito de Turbo y por el oeste con el mar Caribe.",
+   "source_url": "https://es.wikipedia.org/wiki/Necocl%C3%AD",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "olaya": {
+   "title": "Olaya (Antioquia)",
+   "extract": "Olaya es un municipio de Colombia, localizado en la subregión del Occidente antioqueño, en el departamento de Antioquia. Limita al norte con el municipio de Liborina; al este con Belmira y Sopetrán; al sur con Sopetrán, y al oeste con Santa Fe de Antioquia. Su cabecera municipal se encuentra a 73 km de Medellín. Posee una extensión de 90 km², lo que lo convierte en el municipio de menor superficie de la subregión, por debajo de Giraldo y Armenia, que cuentan con 96 km² y 111 km², respectivamente. Su localidad más poblada es el corregimiento de Sucre.",
+   "source_url": "https://es.wikipedia.org/wiki/Olaya_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "peque": {
+   "title": "Peque (Colombia)",
+   "extract": "Peque es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con el municipio de Ituango; por el este con los municipios de Ituango, y Sabanalarga; por el sur con el municipio de Buriticá y por el oeste con los municipios de Cañasgordas, Dabeiba y Uramita. Su cabecera dista 200 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 392 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Peque_(Colombia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "pueblorrico": {
+   "title": "Pueblorrico",
+   "extract": "Pueblorrico es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con los municipios de Salgar y Tarso, por el este con el municipio de Jericó, por el sur con el municipio de Andes y por el oeste con los municipios de Ciudad Bolívar e Hispania.",
+   "source_url": "https://es.wikipedia.org/wiki/Pueblorrico",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "puerto-berrio": {
+   "title": "Puerto Berrío",
+   "extract": "Puerto Berrío es un municipio de Colombia, localizado en la subregión del Magdalena Medio del departamento de Antioquia. Limita por el norte con los municipios de Yolombó, Remedios y Yondó, por el oriente con el departamento de Santander, por el sur con los municipios de Puerto Nare y Caracolí, y por el occidente con los municipios de Caracolí y Maceo. Su cabecera dista 191 kilómetros de la ciudad de Medellín, capital de Antioquia. El municipio posee una extensión de 1.184 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Puerto_Berr%C3%ADo",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "puerto-nare": {
+   "title": "Puerto Nare",
+   "extract": "Puerto Nare es un municipio de Colombia, localizado en la subregión del Magdalena Medio en el departamento de Antioquia. Limita por el norte con los municipios de Caracolí y Puerto Berrío; por el oriente con el departamento de Boyacá, por el sur con el municipio de Puerto Triunfo, y por el occidente con los municipios de San Luis y San Carlos.",
+   "source_url": "https://es.wikipedia.org/wiki/Puerto_Nare",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "puerto-triunfo": {
+   "title": "Puerto Triunfo (Colombia)",
+   "extract": "Puerto Triunfo es un municipio de Colombia, localizado en la subregión del Magdalena Medio en el departamento de Antioquia. Limita por el norte con el municipio de Puerto Nare, por el este con el departamento de Boyacá, por el sur con el municipio de Sonsón y por el oeste con los municipios de San Francisco y San Luis. Dista 180 kilómetros de la ciudad de Medellín, capital de Antioquia, y posee una extensión de 361 kilómetros cuadrados",
+   "source_url": "https://es.wikipedia.org/wiki/Puerto_Triunfo_(Colombia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "remedios": {
+   "title": "Remedios (Antioquia)",
+   "extract": "Remedios es un municipio de Colombia, localizado en la subregión nordeste del departamento de Antioquia. Limita por el norte con el municipio de Segovia, por el este con el departamento de Bolívar y el municipio de Yondó, por el sur con los municipios de Yondó, Puerto Berrío, Yolombó y Yalí, y por el oeste con los municipios de Vegachí y Amalfi.",
+   "source_url": "https://es.wikipedia.org/wiki/Remedios_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "rionegro": {
+   "title": "Rionegro (Antioquia)",
+   "extract": "Rionegro es un municipio de Colombia, ubicado en el departamento de Antioquia. Está localizado en el valle de San Nicolás o también llamado Altiplano del Oriente, en la subregión Oriente, siendo la ciudad con mayor población y la que concentra el movimiento económico de la subregión. Está ubicada a tan solo 35 minutos de Medellín, capital del departamento, gracias al túnel de interconexión Aburrá-Oriente. Limita con Medellín al occidente, con el corrigimiento de Santa Elena. Además, es sede del Aeropuerto Internacional José María Córdova que sirve a la ciudad de Medellín. Su nombre oficial es Ciudad Santiago de Arma de Rionegro.",
+   "source_url": "https://es.wikipedia.org/wiki/Rionegro_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "sabanalarga": {
+   "title": "Sabanalarga (Antioquia)",
+   "extract": "Sabanalarga es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con los municipios de Peque, Ituango y Toledo, por el este con los municipios de Toledo y San Andrés de Cuerquia, por el sur con el municipio de Liborina, y por el oeste con los municipios de Buriticá y Peque.",
+   "source_url": "https://es.wikipedia.org/wiki/Sabanalarga_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "sabaneta": {
+   "title": "Sabaneta (Colombia)",
+   "extract": "Sabaneta es un municipio colombiano ubicado en el Valle de Aburrá en el departamento de Antioquia. Está conurbado con Itagüí y Envigado, que a su vez están conurbados con el distrito de Medellín. Limita por el norte con el municipio de Itagüí, por el este con Envigado, por el sur con Caldas, y por el oeste La Estrella.",
+   "source_url": "https://es.wikipedia.org/wiki/Sabaneta_(Colombia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "salgar": {
+   "title": "Salgar (Antioquia)",
+   "extract": "Salgar es un municipio colombiano localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con los municipios de Urrao, Betulia y Concordia, por el este con Concordia, Venecia y Tarso, por el sur con Pueblorrico y Ciudad Bolívar, y por el oeste con el municipio de El Carmen de Atrato departamento del Chocó y el municipio de Urrao.",
+   "source_url": "https://es.wikipedia.org/wiki/Salgar_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-andres-de-cuerquia": {
+   "title": "San Andrés de Cuerquia",
+   "extract": "San Andrés de Cuerquia es un municipio colombiano situado en la zona norte del departamento de Antioquia de ese país. Limita por el norte con los municipios de Toledo, Briceño y Yarumal, por el este con Yarumal, por el sur con los municipios de Santa Rosa de Osos, San José de la Montaña y Liborina y por el oeste con el municipio de Sabanalarga.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Andr%C3%A9s_de_Cuerquia",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-carlos": {
+   "title": "San Carlos (Antioquia)",
+   "extract": "San Carlos es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de San Rafael, San Roque y Caracolí, por el este con el municipio de Puerto Nare, por el sur con los municipios de Puerto Nare y San Luis y por el oeste con los municipios de Granada y Guatapé.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Carlos_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-francisco": {
+   "title": "San Francisco (Antioquia)",
+   "extract": "San Francisco es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con el municipio de San Luis, por el este y por el sur con el municipio de Sonsón y por el oeste con los municipios de Sonsón y Cocorná. Su cabecera dista 96 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 373 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Francisco_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-jeronimo": {
+   "title": "San Jerónimo (Antioquia)",
+   "extract": "San Jerónimo es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Su cabecera dista 35 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 155 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Jer%C3%B3nimo_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-jose-de-la-montana": {
+   "title": "San José de la Montaña (Antioquia)",
+   "extract": "San José de la Montaña es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Limita por el norte con el municipio de San Andrés de Cuerquia, por el este con el municipio de Santa Rosa de Osos, y por el sur con los municipios de Belmira, Liborina y nuevamente San Andrés de Cuerquia. Su cabecera municipal dista de 129 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 127 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Jos%C3%A9_de_la_Monta%C3%B1a_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-juan-de-uraba": {
+   "title": "San Juan de Urabá",
+   "extract": "San Juan de Urabá es un municipio colombiano, localizado en la subregión de Urabá en el departamento de Antioquia. Su cabecera dista de 483 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 239 km², y una altitud sobre el nivel del mar de 2 metros.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Juan_de_Urab%C3%A1",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-luis": {
+   "title": "San Luis (Antioquia)",
+   "extract": "San Luis es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de San Carlos y Puerto Nare, por el este con el municipio de Puerto Triunfo, por el sur con el municipio de San Francisco y por el oeste con los municipios de Cocorná y Granada.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Luis_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-pedro-de-los-milagros": {
+   "title": "San Pedro de los Milagros",
+   "extract": "San Pedro de los Milagros es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Limita por el norte con los municipios de Belmira y Entrerríos, por el este con el municipio de Donmatías, por el sur con los municipios de Girardota, Copacabana y Bello y por el oeste con el municipio de San Jerónimo.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Pedro_de_los_Milagros",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-pedro-de-uraba": {
+   "title": "San Pedro de Urabá",
+   "extract": "San Pedro de Urabá es un municipio de Colombia, localizado en la subregión de Urabá al noroccidente del departamento de Antioquia. Limita al norte con el municipio de Arboletes, al sur con el municipio de Tierralta (Córdoba), al occidente con el municipio de Turbo y al oriente con el municipio de Valencia (Córdoba). Su cabecera dista 425 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 475 km² y una altura de 140 m s. n. m. en su cabecera municipal.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Pedro_de_Urab%C3%A1",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-rafael": {
+   "title": "San Rafael (Colombia)",
+   "extract": "San Rafael es un municipio de Colombia, ubicado sobre la cordillera andina central y localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de Alejandría y San Roque, por el este y el sur con el municipio de San Carlos y por el oeste con los municipios de Guatapé y Alejandría.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Rafael_(Colombia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-roque": {
+   "title": "San Roque (Antioquia)",
+   "extract": "San Roque es un municipio colombiano ubicado en la región Nordeste del departamento de Antioquia. Limita por el norte con el municipio de Yolombó, por el este con los municipios de Maceo y Caracolí, por el sur con los municipios de San Carlos, San Rafael y Alejandría y por el oeste con el municipio de Santo Domingo.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Roque_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "san-vicente": {
+   "title": "San Vicente Ferrer (Antioquia)",
+   "extract": "San Vicente Ferrer es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con los municipios de Barbosa y Concepción, por el este con los municipios de Concepción y El Peñol, por el sur con los municipios de Marinilla y Rionegro y por el oeste con los municipios de Guarne y Girardota. Su cabecera dista 48 kilómetros de la ciudad de Medellín, capital de Antioquia. El municipio posee una extensión de 243 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/San_Vicente_Ferrer_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "santa-barbara": {
+   "title": "Santa Bárbara (Antioquia)",
+   "extract": "Santa Bárbara es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con el municipio de Caldas, por el este con los municipios de Montebello y Abejorral, por el sur con los municipios de La Pintada y Aguadas del departamento de Caldas y por el oeste con el municipio de Fredonia.",
+   "source_url": "https://es.wikipedia.org/wiki/Santa_B%C3%A1rbara_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "santa-fe-de-antioquia": {
+   "title": "Santa Fe de Antioquia",
+   "extract": "Santa Fe de Antioquia es un municipio de Colombia, ubicado en la subregión Occidente de Antioquia, departamento del que fue capital hasta el 17 de abril de 1826. Limita por el norte con los municipios de Giraldo y Buriticá; por el nororiente con los municipios de Buriticá, Liborina y Olaya; por el oriente con los municipios de Olaya y Sopetrán; por el sur con los municipios de Ebéjico, Anzá y Caicedo; y por el occidente con los municipios de Caicedo, Abriaquí y Giraldo.",
+   "source_url": "https://es.wikipedia.org/wiki/Santa_Fe_de_Antioquia",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "santa-rosa-de-osos": {
+   "title": "Santa Rosa de Osos",
+   "extract": "Santa Rosa de Osos es un municipio de Colombia localizado en la subregión norte del departamento de Antioquia. Es uno de los primeros pueblos fundados en la región de Antioquia durante el periodo colonial Español (1636). Su cabecera municipal está ubicada a 2585 m s. n. m. y dista 74 kilómetros de la ciudad de Medellín, capital del departamento.",
+   "source_url": "https://es.wikipedia.org/wiki/Santa_Rosa_de_Osos",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "santo-domingo": {
+   "title": "Santo Domingo (Antioquia)",
+   "extract": "Santo Domingo es un municipio de Colombia, localizado en la subregión Nordeste del departamento de Antioquia. Limita por el norte con los municipios de Yolombó y Cisneros, por el este con el municipio de San Roque, por el sur con los municipios de Alejandría y Concepción, y por el oeste con los municipios de Barbosa, Donmatías y Santa Rosa de Osos. Santo Domingo es también célebre por ser la cuna de varios escritores, entre ellos el más conocido es Tomás Carrasquilla del cual se conserva su casa natal. En 1993 el director de cine Víctor Gaviria rodó la obra Simón El Mago en el municipio con personajes locales para representar el cuento del autor antioqueño.",
+   "source_url": "https://es.wikipedia.org/wiki/Santo_Domingo_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "segovia": {
+   "title": "Segovia (Antioquia)",
+   "extract": "Segovia es un municipio de Colombia, ubicado en la subregión nordeste del departamento de Antioquia. Limita al norte con los municipios de Zaragoza y El Bagre, al este con el departamento de Bolívar, al sur con el municipio de Remedios, y al oeste, con los municipios de Amalfi y Anorí.",
+   "source_url": "https://es.wikipedia.org/wiki/Segovia_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "sonson": {
+   "title": "Sonsón",
+   "extract": "Sonsón es un municipio de Colombia localizado al sur del departamento de Antioquia, en la jurisdicción de la subregión Oriente.",
+   "source_url": "https://es.wikipedia.org/wiki/Sons%C3%B3n",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "sopetran": {
+   "title": "Sopetrán",
+   "extract": "Sopetrán es un municipio de Colombia, localizado en la subregión Occidente del departamento de Antioquia. Limita por el norte con el municipio de Olaya, por el este con el municipio de Belmira, por el sur con los municipios de San Jerónimo y Ebéjico y por el oeste con el municipio de Santa Fe de Antioquia. Su cabecera dista 40 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 223 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Sopetr%C3%A1n",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "tamesis": {
+   "title": "Támesis (Antioquia)",
+   "extract": "Támesis es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con los municipios de Jericó y Fredonia, por el este con el municipio de Valparaíso, por el sur con los municipios de Caramanta y Jardín y además con el departamento de Caldas, y limita por el oeste con los municipios de Jardín y Jericó. Está conformado por dos corregimientos, 37 veredas y un resguardo indígena denominado Miguel Cértiga Tascón.",
+   "source_url": "https://es.wikipedia.org/wiki/T%C3%A1mesis_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "taraza": {
+   "title": "Tarazá",
+   "extract": "Tarazá es un municipio de Colombia, localizado en la subregión del Bajo Cauca del departamento de Antioquia. Limita por el norte con el departamento de Córdoba y el municipio de Cáceres, por el este con el municipio de Cáceres, por el sur con los municipios de Anorí y Valdivia y por el oeste con el municipio de Ituango. Su cabecera dista 222 kilómetros de la ciudad de Medellín, capital de Antioquia. El municipio posee una extensión de 1.569 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Taraz%C3%A1",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "tarso": {
+   "title": "Tarso (Antioquia)",
+   "extract": "Tarso es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con los municipios de Salgar y Venecia, por el este con los municipios de Venecia, Fredonia y Jericó, por el sur con los municipios de Jericó y Pueblorrico, y por el oeste con los municipios de Pueblorrico y Salgar.",
+   "source_url": "https://es.wikipedia.org/wiki/Tarso_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "titiribi": {
+   "title": "Titiribí",
+   "extract": "Titiribí es un municipio de la República de Colombia, localizado en la subregión suroeste del departamento de Antioquia. Limita por el norte con los municipios de Armenia y Angelópolis, por el este con los municipios de Angelópolis y Amagá, por el sur con el municipio de Venecia, y por el oeste con el municipio de Concordia.",
+   "source_url": "https://es.wikipedia.org/wiki/Titirib%C3%AD",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "toledo": {
+   "title": "Toledo (Antioquia)",
+   "extract": "Toledo es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Su zona rural está conformada por 18 veredas y 2 corregimientos. Su clima es templado debido a su altitud sobre el nivel del mar(1850 m.s.n.m), sin embargo Toledo tiene la peculiaridad de poseer los 3 pisos térmicos;frío en su corregimiento Buenavista; templado en su cabecera municipal; y cálido en su corregimiento El Valle. Limita por el norte con los municipios de Ituango y Briceño, por el este con los municipios de Briceño, Yarumal y San Andrés de Cuerquia, por el sur con San Andrés de Cuerquia y por el oeste con el municipio de Sabanalarga. Su cabecera dista 164 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 139 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Toledo_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "turbo": {
+   "title": "Turbo (Colombia)",
+   "extract": "Turbo es un distrito de Colombia localizado en la subregión de Urabá en el departamento de Antioquia, siendo el municipio más grande de este departamento con una extensión de 3055 km². Se encuentra a 326 km desde Medellín, capital departamental. Limita al norte con el Golfo de Urabá, Necoclí y Arboletes, al oriente con San Pedro de Urabá y Valencia (Córdoba), al suroriente con Apartadó, Carepa y Chigorodó, al sur con Mutatá y al occidente con Riosucio y Unguía.",
+   "source_url": "https://es.wikipedia.org/wiki/Turbo_(Colombia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "uramita": {
+   "title": "Uramita",
+   "extract": "Uramita es un municipio de Colombia, se encuentra ubicado en la subregión Occidente del departamento de Antioquia. Limita por el norte y oeste con el municipio de Dabeiba, por el este con los municipios de Peque y Cañasgordas y por el sur con los municipios de Cañasgordas y Frontino. Su cabecera dista 142 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 236 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Uramita",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "urrao": {
+   "title": "Urrao",
+   "extract": "Urrao es un municipio de Colombia, localizado en la subregión suroeste del departamento de Antioquia. Limita por el norte con los municipios de Frontino y Abriaquí, por el este con los municipios de Abriaquí, Caicedo, Anzá, Betulia y Salgar, y por el sur y el oeste con Vigía del Fuerte y el departamento del Chocó. Es el segundo municipio más grande del departamento. Urrao es célebre por ser la cuna del ciclista profesional colombiano Rigoberto Urán.",
+   "source_url": "https://es.wikipedia.org/wiki/Urrao",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "valdivia": {
+   "title": "Valdivia (Antioquia)",
+   "extract": "Valdivia es un municipio de Colombia, localizado en la subregión Norte del departamento de Antioquia. Limita al norte con el municipio de Tarazá, por el este con los municipios de Tarazá, Anorí y Yarumal, por el sur con los municipios de Yarumal y Briceño, y por el oeste con los municipios de Briceño e Ituango. Su cabecera dista 153 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 545 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Valdivia_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "valparaiso": {
+   "title": "Valparaíso (Antioquia)",
+   "extract": "Valparaíso es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con los municipios de Fredonia y La Pintada, por el este con el departamento de Caldas, por el sur con el municipio de Caramanta y por el oeste con el municipio de Támesis.",
+   "source_url": "https://es.wikipedia.org/wiki/Valpara%C3%ADso_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "vegachi": {
+   "title": "Vegachí",
+   "extract": "Vegachí es un municipio de Colombia, localizado en la subregión Nordeste del departamento de Antioquia. Se encuentra a 147 km de la ciudad de Medellín. Limita por el norte con el municipio de Remedios, por el sur con el municipio de Yalí y por el oeste con el municipio de Amalfi.",
+   "source_url": "https://es.wikipedia.org/wiki/Vegach%C3%AD",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "venecia": {
+   "title": "Venecia (Antioquia)",
+   "extract": "Venecia es un municipio de Colombia, localizado en la subregión Suroeste del departamento de Antioquia. Limita por el norte con los municipios de Titiribí y Amagá, por el este con el municipio de Fredonia, por el sur con los municipios de Fredonia y Tarso, y por el oeste con los municipios de Concordia y Salgar. Su cabecera dista 60 km de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 141 km².",
+   "source_url": "https://es.wikipedia.org/wiki/Venecia_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "vigia-del-fuerte": {
+   "title": "Vigía del Fuerte",
+   "extract": "Vigía del Fuerte es un municipio de Colombia, localizado en la zona de Urabá en el departamento de Antioquia. Limita por el norte con el municipio de Murindó, por el Este con los municipios de Frontino y Urrao y por el sur y oeste con el departamento de Chocó. Su cabecera dista 303 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. Tiene una extensión de 1.780 kilómetros cuadrados.",
+   "source_url": "https://es.wikipedia.org/wiki/Vig%C3%ADa_del_Fuerte",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "yali": {
+   "title": "Yalí",
+   "extract": "Yalí es un municipio de Colombia ubicado en la subregión Nordeste del departamento de Antioquia. Limita por el norte con los municipios circundantes de Vegachí y Amalfi, por el este con el municipio de Remedios y por el sur y el oeste limita con el municipio de Yolombó.",
+   "source_url": "https://es.wikipedia.org/wiki/Yal%C3%AD",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "yarumal": {
+   "title": "Yarumal",
+   "extract": "Yarumal es un municipio de Colombia localizado en la subregión Norte del departamento de Antioquia. Su cabecera municipal está conformada por 20 barrios y la zona rural por 52 veredas y 7 corregimientos. Su clima es frío debido a su elevación sobre el nivel del mar. El nombre actual, Yarumal, proviene de la especie vegetal de nombre Yarumo, de la familia Urticaceae, muy abundante en la región por los días de la fundación y conocida en el lenguaje botánico latino como Cecropia peltata L. El municipio también es llamado la Ciudad Retablo, la Estrella del Norte y la Sultana del Norte.",
+   "source_url": "https://es.wikipedia.org/wiki/Yarumal",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "yolombo": {
+   "title": "Yolombó",
+   "extract": "Yolombó es un municipio de la República de Colombia, ubicado en la subregión nordeste del departamento de Antioquia. Está situado a 108 kilómetros de la ciudad de Medellín, capital del departamento. Posee una extensión de 941 km². Famoso en parte debido a la novela costumbrista de Tomás Carrasquilla titulada \"La Marquesa de Yolombó\", y a la canción “De Yolombó” de la agrupación paisa de música parrandera “Los Cantores de Chipuco”.",
+   "source_url": "https://es.wikipedia.org/wiki/Yolomb%C3%B3",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "yondo": {
+   "title": "Yondó",
+   "extract": "Yondó es un municipio de Colombia, localizado en la subregión del Magdalena Medio en el departamento de Antioquia. Limita por el norte con el municipio de Cantagallo, Bolívar, por el oeste con el municipio de Remedios, por el suroeste con el municipio de Puerto Berrío y por el este con los municipios de Cimitarra, Puerto Parra y Barrancabermeja, estos últimos en el departamento de Santander, está separado de estos últimos por el Río Magdalena. Cuenta con un corregimiento: San Miguel del Tigre.",
+   "source_url": "https://es.wikipedia.org/wiki/Yond%C3%B3",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  },
+  "zaragoza": {
+   "title": "Zaragoza (Antioquia)",
+   "extract": "Zaragoza es un municipio colombiano, localizado en la subregión del Bajo Cauca, en el departamento de Antioquia. Según el censo de 2018, tiene una población de 60 551 habitantes.",
+   "source_url": "https://es.wikipedia.org/wiki/Zaragoza_(Antioquia)",
+   "license": "CC BY-SA 4.0",
+   "own_article": true
+  }
+ }
+}

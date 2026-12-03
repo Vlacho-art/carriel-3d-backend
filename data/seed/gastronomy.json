@@ -1,0 +1,69 @@
+{
+ "as_of": "2026-12-02",
+ "selected_from": "https://es.wikipedia.org/api/rest_v1/page/summary/Gastronom%C3%ADa_paisa",
+ "dishes": [
+  {
+   "id": "bandeja-paisa",
+   "name": "Bandeja paisa",
+   "description": "La bandeja paisa es el plato insignia de la gastronomía paisa y uno de los platos más representativos de Colombia. Es propio de los departamentos de la región Paisa: Antioquia, Caldas, Risaralda y Quindío.",
+   "source": "https://es.wikipedia.org/wiki/Bandeja_paisa",
+   "license": "CC BY-SA 4.0",
+   "municipality_id": null,
+   "subregion_id": null
+  },
+  {
+   "id": "arepa",
+   "name": "Arepa",
+   "description": "La arepa es un alimento tradicional y esencial en las gastronomías de Colombia y Venezuela, elaborado principalmente con masa de maíz molido, que se prepara de forma redonda y aplanada, cocinándose en plancha (budare), horneada o frita, logrando una corteza crujiente y un interior tierno. Constituye un alimento cotidiano que se consume en cualquier momento del día —desayuno, almuerzo, cena o como acompañante— ya sea sola, con mantequilla, queso o rellena con ingredientes variados como carne mechada, pollo, huevos, aguacate, frijoles negros, chorizo o combinaciones regionales.",
+   "source": "https://es.wikipedia.org/wiki/Arepa",
+   "license": "CC BY-SA 4.0",
+   "municipality_id": null,
+   "subregion_id": null
+  },
+  {
+   "id": "sancocho",
+   "name": "Sancocho",
+   "description": "El sancocho es una sopa elaborada con carnes, tubérculos, verduras y condimentos, típico de varios países hispanoamericanos, especialmente de aquellos que pertenecieron al antiguo Virreinato de Nueva Granada, así como en las islas del Caribe hispano. Entre sus orígenes se ha intentado relacionarlo con el ajiaco taíno, el cocido español, la olla podrida española, y los estofados corso, irlandés, danés, alemán, italiano y francés. Sin embargo, la elaboración de caldos es un proceso intuitivo que consiste en echar alimentos en agua y hervirlos. En ese sentido, la identidad del plato estará determinadas por los productos originarios de cada región y la selección de los mismos con base en las inclinaciones culturales de cada región.",
+   "source": "https://es.wikipedia.org/wiki/Sancocho",
+   "license": "CC BY-SA 4.0",
+   "municipality_id": null,
+   "subregion_id": null
+  },
+  {
+   "id": "mazamorra",
+   "name": "Mazamorra",
+   "description": "El término mazamorra, o masamorra, hace referencia a preparaciones muy distintas, que suelen en común ser alimentos semilíquidos de consistencia espesa.",
+   "source": "https://es.wikipedia.org/wiki/Mazamorra",
+   "license": "CC BY-SA 4.0",
+   "municipality_id": null,
+   "subregion_id": null
+  },
+  {
+   "id": "empanada",
+   "name": "Empanada",
+   "description": "La empanada o pastel es una fina masa de pan, masa quebrada u hojaldre rellena con una preparación salada o dulce y cocida al horno o frita. El relleno puede incluir carnes roja o blanca, queso, pescado, verdura o fruta. La masa, generalmente, es de harina de trigo –aunque también puede usarse harina de maíz u otros cereales– y suele llevar alguna grasa, aceite o manteca. Las empanadas son un plato tradicional de la mayoría de las cocinas de los países hispanos, como Filipinas, España e Hispanoamérica.",
+   "source": "https://es.wikipedia.org/wiki/Empanada",
+   "license": "CC BY-SA 4.0",
+   "municipality_id": null,
+   "subregion_id": null
+  },
+  {
+   "id": "morcilla",
+   "name": "Morcilla",
+   "description": "La morcilla, mbusia, morcillona, rellena, moronga, prieta o relleno, es un embutido a base de sangre cocida, generalmente de cerdo. Suele mezclarse con grasa de cerdo, cebolla y diferentes especias, además, puede contener algún otro ingrediente no cárnico como el poleo",
+   "source": "https://es.wikipedia.org/wiki/Morcilla",
+   "license": "CC BY-SA 4.0",
+   "municipality_id": null,
+   "subregion_id": null
+  },
+  {
+   "id": "chicharron",
+   "name": "Chicharrón",
+   "description": "El chicharrón es una comida que en algunos países se obtiene tras derretir la grasa del cerdo, en otros se usa la grasa del cerdo para cocinar la carne y en otros consiste en una fritura de la piel del cerdo con o sin carne.",
+   "source": "https://es.wikipedia.org/wiki/Chicharr%C3%B3n",
+   "license": "CC BY-SA 4.0",
+   "municipality_id": null,
+   "subregion_id": null
+  }
+ ]
+}

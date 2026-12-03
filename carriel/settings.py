@@ -28,6 +28,7 @@ INSTALLED_APPS = [
     "apps.core",
     "apps.geodata",
     "apps.places",
+    "apps.culture",
 ]
 
 MIDDLEWARE = [
