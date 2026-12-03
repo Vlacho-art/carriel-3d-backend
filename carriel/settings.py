@@ -83,6 +83,7 @@ THROTTLE_REQUESTS_PER_MINUTE = 120
 
 # Solo para la carga offline de destacados (PLAN D-34).
 SERPAPI_API_KEY = os.environ.get("SERPAPI_API_KEY", "")
+SEARCHAPI_API_KEY = os.environ.get("SEARCHAPI_API_KEY", "")
 HTTP_USER_AGENT = os.environ.get("HTTP_USER_AGENT", "Carriel3D/0.1 (proyecto academico)")
 # Las pruebas nunca consultan Overpass.
 LIVE_REFRESH = os.environ.get("LIVE_REFRESH", "true") == "true" and "test" not in sys.argv
