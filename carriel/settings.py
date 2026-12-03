@@ -30,6 +30,7 @@ INSTALLED_APPS = [
     "apps.places",
     "apps.culture",
     "apps.recommender",
+    "apps.reviews",
 ]
 
 MIDDLEWARE = [
