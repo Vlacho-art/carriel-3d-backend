@@ -18,13 +18,12 @@ def meta():
 
 
 def verified_first():
-    """Hospedajes con reseñas y calificación publicadas primero; el resto no cambia."""
+    """Hoteles y sitios con opiniones y calificación primero; el resto no cambia."""
     rated, texts = featured.ratings(), extras.load()
 
     def key(place):
-        lodging = place["place_type"] == "lodging"
-        reviewed = lodging and bool(texts.get(place["id"], {}).get("reviews"))
-        return (not reviewed, not (lodging and place["id"] in rated))
+        reviewed = bool(texts.get(place["id"], {}).get("reviews"))
+        return (not reviewed, place["id"] not in rated)
 
     return key
 

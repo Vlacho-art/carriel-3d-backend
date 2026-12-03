@@ -8,7 +8,7 @@ from functools import lru_cache
 from django.conf import settings
 
 from apps.geodata.services import boundaries
-from apps.places.services import photos
+from apps.places.services import extras, photos
 
 PATH = settings.BASE_DIR / "data" / "processed" / "featured.json"
 PER_TYPE = 5
@@ -32,6 +32,15 @@ def distance_m(a, b):
     x = math.radians(b[1] - a[1]) * math.cos(math.radians((a[0] + b[0]) / 2))
     y = math.radians(b[0] - a[0])
     return 6_371_000 * math.hypot(x, y)
+
+
+def similar(left, right):
+    return SequenceMatcher(None, left.casefold(), right.casefold()).ratio() >= 0.6
+
+
+def key_of(place):
+    """Id del lugar del catálogo o, si el destacado no está en él, uno propio."""
+    return place["place_id"] or f"destacado:{place['municipality_id']}:{place['name']}"
 
 
 def match(name, point, place_type, places):
@@ -138,6 +147,9 @@ def ratings():
     }
     if RATINGS_PATH.exists():
         found.update(json.loads(RATINGS_PATH.read_text(encoding="utf-8"))["ratings"])
+    for place_id, entry in extras.load().items():
+        if entry.get("rating"):
+            found.setdefault(place_id, entry["rating"])
     return found
 
 
@@ -159,6 +171,7 @@ def by_subregion(subregion_id, path_of):
             "municipality_name": names.get(p["municipality_id"]),
             "image": path_of((photos.of(p["place_id"]) or {}).get("url")),
             "photo": credit(photos.of(p["place_id"])),
+            "comments": extras.reviews_for(key_of(p)),
         }
         for p in data["places"]
         if p["subregion_id"] == subregion_id
