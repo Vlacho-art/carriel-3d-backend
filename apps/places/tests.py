@@ -1,6 +1,7 @@
 """Pruebas de vigencia, puntaje, limpieza, filtros y snapshot real."""
 
 from datetime import date
+from unittest import skipUnless
 
 from django.test import SimpleTestCase
 
@@ -54,6 +55,16 @@ class FreshnessTests(SimpleTestCase):
         self.assertEqual(freshness.score({"website": "x"}, date(2000, 1, 1), TODAY), 25)
 
 
+def pandas_loads():
+    """Algunos equipos con Windows bloquean sus DLL (BUG-03); en CI siempre carga."""
+    try:
+        import pandas  # noqa: F401
+    except ImportError:
+        return False
+    return True
+
+
+@skipUnless(pandas_loads(), "pandas no carga en este equipo (BUG-03)")
 class CleanTests(SimpleTestCase):
     def test_discards_invalid_closed_and_outside(self):
         elements = [
