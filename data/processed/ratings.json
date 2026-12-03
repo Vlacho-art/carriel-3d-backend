@@ -1,0 +1,1004 @@
+{
+ "ratings": {
+  "osm:node/4146779004": {
+   "rating": 4.1,
+   "reviews": 45,
+   "price_cop": 131864,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4690772389": {
+   "rating": 3.1,
+   "reviews": 51,
+   "price_cop": 89740,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10284086449": {
+   "rating": 4.7,
+   "reviews": 1168,
+   "price_cop": 476000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4351347199": {
+   "rating": 4.1,
+   "reviews": 383,
+   "price_cop": 90440,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9487703717": {
+   "rating": 3.4,
+   "reviews": 144,
+   "price_cop": 142496,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/335679006": {
+   "rating": 4.1,
+   "reviews": 473,
+   "price_cop": 90898,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/484625860": {
+   "rating": 3.4,
+   "reviews": 41,
+   "price_cop": 137928,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/784613925": {
+   "rating": 4.8,
+   "reviews": 7930,
+   "price_cop": 672143,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/12748592401": {
+   "rating": 4.7,
+   "reviews": 590,
+   "price_cop": 98000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/13450714799": {
+   "rating": 4.5,
+   "reviews": 875,
+   "price_cop": 198494,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/11438930914": {
+   "rating": 4.6,
+   "reviews": 41,
+   "price_cop": 189952,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/6052081579": {
+   "rating": 4.9,
+   "reviews": 95,
+   "price_cop": 100000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4947827122": {
+   "rating": 4.6,
+   "reviews": 328,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/12215314558": {
+   "rating": 4.7,
+   "reviews": 35,
+   "price_cop": 144492,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/11057608705": {
+   "rating": 4.5,
+   "reviews": 725,
+   "price_cop": 95636,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4167483789": {
+   "rating": 5,
+   "reviews": 8,
+   "price_cop": 91177,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10012566718": {
+   "rating": 4.1,
+   "reviews": 39,
+   "price_cop": 159504,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/12111661156": {
+   "rating": 5,
+   "reviews": 58,
+   "price_cop": 160000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10718089305": {
+   "rating": 4.6,
+   "reviews": 517,
+   "price_cop": 200000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10184477244": {
+   "rating": 4.5,
+   "reviews": 251,
+   "price_cop": 333200,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/484786976": {
+   "rating": 4.5,
+   "reviews": 527,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4985996843": {
+   "rating": 4.5,
+   "reviews": 89,
+   "price_cop": 98908,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4682302992": {
+   "rating": 1.5,
+   "reviews": 2,
+   "price_cop": 100370,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4044855809": {
+   "rating": 4.4,
+   "reviews": 594,
+   "price_cop": 130900,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/6766376485": {
+   "rating": 4,
+   "reviews": 1,
+   "price_cop": 185102,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/5518618744": {
+   "rating": 4.2,
+   "reviews": 240,
+   "price_cop": 294563,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/12110537320": {
+   "rating": 4.7,
+   "reviews": 449,
+   "price_cop": 101744,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/13472508301": {
+   "rating": 4.7,
+   "reviews": 55,
+   "price_cop": 173200,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4441423090": {
+   "rating": 4.6,
+   "reviews": 350,
+   "price_cop": 200000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/6057686146": {
+   "rating": 4.3,
+   "reviews": 282,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4802544354": {
+   "rating": 4.2,
+   "reviews": 382,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/5101585423": {
+   "rating": 4.1,
+   "reviews": 77,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/3623903961": {
+   "rating": 4.5,
+   "reviews": 494,
+   "price_cop": 296263,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/3608213593": {
+   "rating": 4.4,
+   "reviews": 311,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9291021700": {
+   "rating": 4.2,
+   "reviews": 541,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4839411138": {
+   "rating": 4.7,
+   "reviews": 277,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/493816478": {
+   "rating": 4.4,
+   "reviews": 576,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/13954130711": {
+   "rating": 4.7,
+   "reviews": 327,
+   "price_cop": 319648,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9366282217": {
+   "rating": 4.5,
+   "reviews": 115,
+   "price_cop": 257040,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10597208305": {
+   "rating": 4.2,
+   "reviews": 548,
+   "price_cop": 250000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10604529607": {
+   "rating": 4.6,
+   "reviews": 226,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9371400718": {
+   "rating": 4.7,
+   "reviews": 143,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9366282017": {
+   "rating": 4.6,
+   "reviews": 502,
+   "price_cop": 272544,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9371401017": {
+   "rating": 4.5,
+   "reviews": 182,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4779458822": {
+   "rating": 4.9,
+   "reviews": 22,
+   "price_cop": 155362,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4773427243": {
+   "rating": 4.2,
+   "reviews": 217,
+   "price_cop": 205998,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4773133850": {
+   "rating": 3.5,
+   "reviews": 230,
+   "price_cop": 152607,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/11930865267": {
+   "rating": 4.6,
+   "reviews": 576,
+   "price_cop": 436500,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/5330313062": {
+   "rating": 4.7,
+   "reviews": 1401,
+   "price_cop": 465632,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4773794526": {
+   "rating": 4.8,
+   "reviews": 405,
+   "price_cop": 160000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4771904724": {
+   "rating": 4.1,
+   "reviews": 425,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/5352569927": {
+   "rating": 4.2,
+   "reviews": 725,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10535897991": {
+   "rating": 4.1,
+   "reviews": 200,
+   "price_cop": 54957,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/8943305852": {
+   "rating": 4.1,
+   "reviews": 131,
+   "price_cop": 136848,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/5849465222": {
+   "rating": 3.7,
+   "reviews": 75,
+   "price_cop": 110000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9395674917": {
+   "rating": 4.2,
+   "reviews": 482,
+   "price_cop": 132000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/529549340": {
+   "rating": 4.4,
+   "reviews": 625,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9397835217": {
+   "rating": 3.9,
+   "reviews": 306,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9395710917": {
+   "rating": 3.9,
+   "reviews": 361,
+   "price_cop": 118236,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9397037818": {
+   "rating": 4,
+   "reviews": 496,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/6993983301": {
+   "rating": 3.7,
+   "reviews": 485,
+   "price_cop": 171360,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9395730717": {
+   "rating": 3.9,
+   "reviews": 278,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10039012818": {
+   "rating": 4.1,
+   "reviews": 279,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4779458825": {
+   "rating": 4.6,
+   "reviews": 1271,
+   "price_cop": 300000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4741737526": {
+   "rating": 4.2,
+   "reviews": 5,
+   "price_cop": 78756,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/11577926804": {
+   "rating": 4.1,
+   "reviews": 298,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4741737523": {
+   "rating": 4.1,
+   "reviews": 379,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4741737527": {
+   "rating": 3.5,
+   "reviews": 14,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/806649150": {
+   "rating": 4.9,
+   "reviews": 143,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/12843162572": {
+   "rating": 3.9,
+   "reviews": 149,
+   "price_cop": 100008,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/753520319": {
+   "rating": 4.5,
+   "reviews": 131,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4762499834": {
+   "rating": 4.3,
+   "reviews": 119,
+   "price_cop": 150000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/708331052": {
+   "rating": 4.5,
+   "reviews": 286,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9269043459": {
+   "rating": 4.4,
+   "reviews": 433,
+   "price_cop": 130000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/578285177": {
+   "rating": 4.1,
+   "reviews": 510,
+   "price_cop": 75000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/578285180": {
+   "rating": 4.2,
+   "reviews": 2030,
+   "price_cop": 197743,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/5541602339": {
+   "rating": 3.9,
+   "reviews": 181,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/7837398587": {
+   "rating": 4.2,
+   "reviews": 623,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/578285178": {
+   "rating": 4.3,
+   "reviews": 1074,
+   "price_cop": 236810,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4760883022": {
+   "rating": 5,
+   "reviews": 1,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4758838522": {
+   "rating": 4,
+   "reviews": 25,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4758810625": {
+   "rating": 4.6,
+   "reviews": 44,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/508508328": {
+   "rating": 4.1,
+   "reviews": 230,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4758624822": {
+   "rating": 4,
+   "reviews": 155,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4760882922": {
+   "rating": 4.3,
+   "reviews": 10,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4370224916": {
+   "rating": 4.6,
+   "reviews": 5,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4758810624": {
+   "rating": 4,
+   "reviews": 279,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4758786823": {
+   "rating": 3.7,
+   "reviews": 43,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/12097361071": {
+   "rating": 4.8,
+   "reviews": 51,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4725214394": {
+   "rating": 4,
+   "reviews": 159,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/12096326735": {
+   "rating": 3.3,
+   "reviews": 110,
+   "price_cop": 161804,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4707366592": {
+   "rating": 4.1,
+   "reviews": 52,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10245241210": {
+   "rating": 5,
+   "reviews": 77,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/9254856724": {
+   "rating": 4.5,
+   "reviews": 80,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4782668937": {
+   "rating": 4.5,
+   "reviews": 591,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/437375615": {
+   "rating": 4.3,
+   "reviews": 607,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/530389394": {
+   "rating": 4.5,
+   "reviews": 267,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/442524409": {
+   "rating": 3.9,
+   "reviews": 225,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4879512921": {
+   "rating": 4.3,
+   "reviews": 141,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/6404817654": {
+   "rating": 4.4,
+   "reviews": 174,
+   "price_cop": 394650,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4842369721": {
+   "rating": 4.5,
+   "reviews": 443,
+   "price_cop": 161096,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/10316651679": {
+   "rating": 4.4,
+   "reviews": 311,
+   "price_cop": 99988,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/13797687154": {
+   "rating": 4.1,
+   "reviews": 485,
+   "price_cop": 112200,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/13736708262": {
+   "rating": 3.8,
+   "reviews": 16,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/13846851801": {
+   "rating": 3.9,
+   "reviews": 21,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/13707322122": {
+   "rating": 3.9,
+   "reviews": 200,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/1656777691": {
+   "rating": 4.2,
+   "reviews": 1456,
+   "price_cop": 133000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4770355321": {
+   "rating": 4.1,
+   "reviews": 184,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4770353223": {
+   "rating": 3.9,
+   "reviews": 49,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4770355124": {
+   "rating": 4.2,
+   "reviews": 112,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/13610779813": {
+   "rating": 4.4,
+   "reviews": 105,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4770355323": {
+   "rating": 4.7,
+   "reviews": 34,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4770355125": {
+   "rating": 3.9,
+   "reviews": 64,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/6539708386": {
+   "rating": 4.4,
+   "reviews": 27,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4765412428": {
+   "rating": 4.6,
+   "reviews": 55,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/5973626807": {
+   "rating": 4.2,
+   "reviews": 127,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4765502622": {
+   "rating": 4.1,
+   "reviews": 258,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/780586274": {
+   "rating": 4.2,
+   "reviews": 590,
+   "price_cop": 225643,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/137622690": {
+   "rating": 4.7,
+   "reviews": 527,
+   "price_cop": 341307,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/1286906448": {
+   "rating": 4.5,
+   "reviews": 2331,
+   "price_cop": 251096,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/4598164892": {
+   "rating": 4.6,
+   "reviews": 1714,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/965619516": {
+   "rating": 4.9,
+   "reviews": 539,
+   "price_cop": 800000,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/1094340111": {
+   "rating": 4.7,
+   "reviews": 229,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:way/1102709574": {
+   "rating": 4.5,
+   "reviews": 170,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  },
+  "osm:node/6282109485": {
+   "rating": 4.4,
+   "reviews": 185,
+   "price_cop": null,
+   "check_in": "2027-02-02",
+   "as_of": "2026-12-03",
+   "source": "Google (vía SearchApi)"
+  }
+ }
+}
