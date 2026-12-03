@@ -61,3 +61,16 @@ alguien consultó. Se necesitan al menos 100 filas (CA-10), la mayoría de aloja
 Se registran precios publicados por el establecimiento u otras fuentes abiertas, no copiados de
 plataformas que exijan clave o registro.
 
+## Generación de datos en GitHub Actions
+
+Algunos equipos con Windows bloquean las librerías de pandas y scikit-learn (Control de
+aplicaciones). El flujo `Generar datos` las ejecuta en Linux:
+
+```bash
+git push -f origin HEAD:data-build          # lanza el flujo
+git fetch origin data-build                 # al terminar
+git checkout origin/data-build -- data/processed/places.json
+```
+
+El registro de la ejecución queda en `data/processed/build_report.txt`, solo en `data-build`.
+

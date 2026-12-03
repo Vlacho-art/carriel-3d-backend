@@ -1,0 +1,94 @@
+"""Validación de parámetros y filtros combinables (RF-07)."""
+
+import unicodedata
+
+from apps.core.models import ApiError
+from apps.places.models import INTERESTS, PLACE_TYPES
+
+MAX_PAGE_SIZE = 100
+MAP_FIELDS = ("id", "name", "place_type", "municipality_id", "lat", "lon", "freshness")
+
+
+def normalize(text):
+    plain = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return plain.casefold().strip()
+
+
+def invalid(message):
+    return ApiError("invalid_parameter", message, 400)
+
+
+def integer(params, name, low, high, default=None):
+    raw = params.get(name)
+    if raw in (None, ""):
+        return default
+    if not (raw.isascii() and raw.isdigit() and len(raw) <= 10 and low <= int(raw) <= high):
+        raise invalid(f"{name} debe ser un entero entre {low} y {high}.")
+    return int(raw)
+
+
+def choice(params, name, allowed, default=None):
+    raw = params.get(name) or default
+    if raw is not None and raw not in allowed:
+        raise invalid(f"{name} no es un valor permitido.")
+    return raw
+
+
+def parse(params, municipality_ids, subregion_ids):
+    interests = [i for i in params.get("interests", "").split(",") if i]
+    if any(i not in INTERESTS for i in interests):
+        raise invalid("interests contiene un valor no permitido.")
+    query = params.get("q", "")
+    if len(query) > 80:
+        raise invalid("q admite máximo 80 caracteres.")
+    found = {
+        "municipality": choice(params, "municipality", municipality_ids),
+        "subregion": choice(params, "subregion", subregion_ids),
+        "type": choice(params, "type", PLACE_TYPES),
+        "q": normalize(query),
+        "price_min": integer(params, "price_min", 0, 100_000_000),
+        "price_max": integer(params, "price_max", 0, 100_000_000),
+        "score_min": integer(params, "score_min", 0, 100),
+        "interests": set(interests),
+        "view": choice(params, "view", ("map", "card"), "card"),
+        "page": integer(params, "page", 1, 100_000, 1),
+        "page_size": integer(params, "page_size", 1, MAX_PAGE_SIZE, 20),
+    }
+    low, high = found["price_min"], found["price_max"]
+    if low is not None and high is not None and low > high:
+        raise invalid("price_min no puede superar price_max.")
+    return found
+
+
+def matches_price(place, low, high):
+    """Con filtro de precio, un lugar sin estimación no coincide."""
+    if low is None and high is None:
+        return True
+    if place["price_min"] is None:
+        return False
+    return (high is None or place["price_min"] <= high) and (
+        low is None or place["price_max"] >= low
+    )
+
+
+def apply(places, criteria, municipality_subregions):
+    def matches(p):
+        return (
+            criteria["municipality"] in (None, p["municipality_id"])
+            and criteria["subregion"] in (None, municipality_subregions[p["municipality_id"]])
+            and criteria["type"] in (None, p["place_type"])
+            and (not criteria["q"] or criteria["q"] in normalize(p["name"]))
+            and p["score"] >= (criteria["score_min"] or 0)
+            and (not criteria["interests"] or criteria["interests"] & set(p["tags"]))
+            and matches_price(p, criteria["price_min"], criteria["price_max"])
+        )
+
+    return [p for p in places if p["freshness"] != "closed" and matches(p)]
+
+
+def paginate(items, criteria):
+    start = (criteria["page"] - 1) * criteria["page_size"]
+    page = items[start : start + criteria["page_size"]]
+    if criteria["view"] == "map":
+        page = [{key: p[key] for key in MAP_FIELDS} for p in page]
+    return page

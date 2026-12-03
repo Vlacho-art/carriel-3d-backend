@@ -1,0 +1,21 @@
+Bajo Cauca: 110 elementos
+Magdalena Medio: 91 elementos
+Nordeste: 107 elementos
+Norte: 268 elementos
+Occidente: 177 elementos
+Oriente: 631 elementos
+Suroeste: 426 elementos
+Urabá: 205 elementos
+Valle de Aburrá: 2333 elementos
+4275 lugares de 4348 elementos: {'attraction': 498, 'restaurant': 2024, 'lodging': 987, 'activity': 766}
+ssss/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/django/core/handlers/base.py:63: UserWarning: No directory at: /home/runner/work/carriel-3d-backend/carriel-3d-backend/staticfiles/
+  mw_instance = middleware(adapted_handler)
+.................................../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/django/core/handlers/base.py:63: UserWarning: No directory at: /home/runner/work/carriel-3d-backend/carriel-3d-backend/staticfiles/
+  mw_instance = middleware(adapted_handler)
+...
+----------------------------------------------------------------------
+Ran 42 tests in 0.412s
+
+OK (skipped=4)
+Found 42 test(s).
+System check identified no issues (0 silenced).
