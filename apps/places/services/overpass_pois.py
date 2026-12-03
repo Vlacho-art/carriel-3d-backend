@@ -41,25 +41,32 @@ CATEGORIES = {
 }
 
 
-def build_query(relation_id):
+def build_query(area, timeout=180):
+    """`area`: id de relación (int) o caja (sur, oeste, norte, este)."""
     values = {}
     for key, value in CATEGORIES:
         values.setdefault(key, []).append(value)
+    if isinstance(area, int):
+        setup, where = f"area(id:{3_600_000_000 + area})->.a;", "area.a"
+    else:
+        setup, where = "", ",".join(f"{value:.5f}" for value in area)
     clauses = "".join(
-        f'nwr(area.a)["name"]["{key}"~"^({"|".join(found)})$"];' for key, found in values.items()
+        f'nwr({where})["name"]["{key}"~"^({"|".join(found)})$"];' for key, found in values.items()
     )
-    area_id = 3_600_000_000 + relation_id
-    return f"[out:json][timeout:180];area(id:{area_id})->.a;({clauses});out center meta;"
+    return f"[out:json][timeout:{timeout}];{setup}({clauses});out center meta;"
 
 
-def fetch_subregion(relation_id):
-    response = http_client.request(
-        "POST", settings.OVERPASS_URL, data={"data": build_query(relation_id)}, timeout=240
-    )
+def fetch(area, server_timeout=180, **options):
+    query = build_query(area, server_timeout)
+    response = http_client.request("POST", settings.OVERPASS_URL, data={"data": query}, **options)
     payload = response.json()
     if "remark" in payload:  # Overpass informa así los resultados truncados
         raise ValueError(payload["remark"])
     return payload["elements"]
+
+
+def fetch_subregion(relation_id):
+    return fetch(relation_id, timeout=240)
 
 
 class MunicipalityIndex:
