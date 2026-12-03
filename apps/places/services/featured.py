@@ -12,6 +12,7 @@ from apps.places.services import photos
 
 PATH = settings.BASE_DIR / "data" / "processed" / "featured.json"
 PER_TYPE = 5
+RATINGS_PATH = settings.BASE_DIR / "data" / "processed" / "ratings.json"
 MIN_REVIEWS = 10
 # Pueblo turístico principal de cada subregión: buscar por subregión devuelve todo Antioquia.
 ANCHORS = {
@@ -121,19 +122,23 @@ def load():
 
 @lru_cache(maxsize=1)
 def ratings():
-    """Id del lugar del catálogo -> calificación y precio públicos de referencia."""
+    """Id del catálogo -> calificación y precio de referencia (destacados y SearchApi)."""
     data = load()
-    return {
+    found = {
         p["place_id"]: {
             "rating": p["rating"],
             "reviews": p["reviews"],
             "price_cop": p["price_cop"],
             "check_in": data.get("check_in"),
             "as_of": data["as_of"],
+            "source": "Google (vía SerpApi)",
         }
         for p in data["places"]
         if p["place_id"] and p["rating"]
     }
+    if RATINGS_PATH.exists():
+        found.update(json.loads(RATINGS_PATH.read_text(encoding="utf-8"))["ratings"])
+    return found
 
 
 def attach_rating(place):

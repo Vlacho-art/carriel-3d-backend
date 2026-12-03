@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 from django.test import SimpleTestCase
 
-from apps.places.services import featured, media, photos, repository, serpapi
+from apps.places.services import featured, media, photos, repository, searchapi, serpapi
 from apps.recommender.ml.content_based import similarity_reason
 
 KEY = "a" * 64
@@ -89,3 +89,24 @@ class FeaturedTests(SimpleTestCase):
             self.assertEqual(self.client.get("/api/v1/photos/0000/").status_code, 404)
             self.assertEqual(request.call_count, 1)
         media.fetch.cache_clear()
+
+    def test_searchapi_caches_and_keeps_key_out_of_url_and_disk(self):
+        with (
+            TemporaryDirectory() as folder,
+            patch.object(searchapi, "CACHE_DIR", Path(folder)),
+            patch.object(searchapi, "api_key", return_value=KEY),
+            patch.object(searchapi.requests, "get") as get,
+        ):
+            get.return_value.status_code = 200
+            get.return_value.json.return_value = {"properties": []}
+            client = searchapi.Client(limit=1)
+            for _ in range(2):
+                client.search({"engine": "google_hotels", "q": "a"})
+            self.assertEqual(get.call_count, 1)
+            self.assertNotIn(KEY, json.dumps(get.call_args.kwargs["params"]))
+            self.assertNotIn(KEY, next(Path(folder).iterdir()).read_text(encoding="utf-8"))
+
+    def test_ratings_file_keeps_only_facts(self):
+        allowed = {"rating", "reviews", "price_cop", "check_in", "as_of", "source"}
+        for rating in featured.ratings().values():
+            self.assertEqual(set(rating), allowed)
