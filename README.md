@@ -82,3 +82,9 @@ El registro de la ejecución queda en `data/processed/build_report.txt`, solo en
 - `tipo`: hotel, hostal, finca, cabaña, hostería o casa rural (el más preciso).
 - `estrellas` y `capacidad`: solo si la fuente las indica; si no, vacías.
 - `servicios`: separados por `;` (por ejemplo `piscina;parqueadero;desayuno`).
+
+## Reseñas y presupuesto
+
+- `GET /api/v1/places/{id}/reviews/`: reseñas de `data/seed/reviews_seed.json` (hoy vacío). Cada una
+  exige `source`; las de ejemplo llevan `is_demo: true` y no entran en el promedio.
+- `GET /api/v1/budget/estimate/?municipality&days&people&level`: estimado sin alojamiento (D-30).

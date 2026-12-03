@@ -4,5 +4,6 @@ from apps.recommender import views
 
 urlpatterns = [
     path("recommendations/", views.recommendations),
+    path("budget/estimate/", views.budget_estimate),
     path("places/<path:place_id>/similar/", views.similar),
 ]
