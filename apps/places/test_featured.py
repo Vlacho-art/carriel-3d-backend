@@ -5,7 +5,15 @@ from unittest.mock import patch
 
 from django.test import SimpleTestCase
 
-from apps.places.services import featured, media, photos, repository, searchapi, serpapi
+from apps.places.services import (
+    extras,
+    featured,
+    media,
+    photos,
+    repository,
+    searchapi,
+    serpapi,
+)
 from apps.recommender.ml.content_based import similarity_reason
 
 KEY = "a" * 64
@@ -110,3 +118,42 @@ class FeaturedTests(SimpleTestCase):
         allowed = {"rating", "reviews", "price_cop", "check_in", "as_of", "source"}
         for rating in featured.ratings().values():
             self.assertEqual(set(rating), allowed)
+
+    def test_review_fragments_are_short_positive_and_anonymous(self):
+        raw = [
+            {"rating": 1, "text": "x" * 80, "iso_date": "2026-01-01T00:00:00Z"},
+            {"rating": 5, "text": "Escríbanme a a@b.com, excelente todo", "iso_date": "2026-01-01"},
+            {
+                "rating": 5,
+                "text": "Muy limpio. " * 40,
+                "iso_date": "2026-01-02T00:00:00Z",
+                "user": {"name": "Persona"},
+            },
+        ]
+        (kept,) = extras.fragments(raw)
+        self.assertEqual(set(kept), {"rating", "text", "date"})
+        self.assertLessEqual(len(kept["text"]), extras.MAX_CHARS + 1)
+
+    def test_reviews_endpoint_and_lodging_order(self):
+        place_id = next(k for k, v in extras.load().items() if v["reviews"])
+        body = self.client.get(f"/api/v1/places/{place_id}/reviews/").json()
+        self.assertTrue(body["results"])
+        for review in body["results"]:
+            self.assertEqual(review["author_alias"], "Huésped")
+            self.assertGreaterEqual(review["rating"], 4)
+        listed = self.client.get("/api/v1/places/?municipality=jardin&type=lodging").json()
+        self.assertTrue(extras.load()[listed["results"][0]["id"]]["reviews"])
+
+    def test_budget_adds_chosen_lodging(self):
+        found = self.client.get("/api/v1/budget/lodging-options/?municipality=jardin").json()
+        option = found["results"][0]
+        url = "/api/v1/budget/estimate/?municipality=jardin&days=3&people=3"
+        without = self.client.get(url).json()
+        chosen = self.client.get(
+            url, {"municipality": "jardin", "days": 3, "people": 3, "lodging": option["id"]}
+        ).json()
+        extra = option["price_cop"] * 2 * 2  # 2 noches, 2 habitaciones
+        self.assertIn("lodging", without["excluded"])
+        self.assertNotIn("lodging", chosen["excluded"])
+        self.assertEqual(chosen["total_mid"], without["total_mid"] + extra)
+        self.assertEqual(self.client.get(url + "&lodging=osm:node/1").status_code, 400)
