@@ -6,6 +6,8 @@ import joblib
 from django.conf import settings
 
 from apps.core.models import ApiError
+from apps.geodata.services import boundaries
+from apps.places.services.featured import distance_m
 from apps.recommender.ml import features
 from apps.recommender.models import Recommendation
 
@@ -83,6 +85,21 @@ def by_interests(model, places, interests, municipality=None, limit=LIMIT):
     return ranked(model, query, candidates, reason, limit)
 
 
+def similarity_reason(base, place, names):
+    """Qué comparten (categoría e intereses) y dónde queda respecto al lugar elegido."""
+    if place["category"] == base["category"]:
+        kind = f"Otra opción de {place['category'].lower()}"
+    else:
+        kind = f"{place['category']}, un plan afín"
+    shared = sorted(set(base["tags"]) & set(place["tags"]))
+    if shared:
+        kind += " para quien busca " + " y ".join(features.INTEREST_LABELS[i] for i in shared)
+    km = distance_m((base["lat"], base["lon"]), (place["lat"], place["lon"])) / 1000
+    distance = "menos de 1 km" if km < 1 else f"unos {km:.0f} km en línea recta"
+    town = names.get(place["municipality_id"], "otro municipio")
+    return f"{kind}. Está en {town}, a {distance} de {base['name']}."
+
+
 def similar(model, places, place_id, limit=LIMIT):
     available = known(model, places)
     base = next((p for p in available if p["id"] == place_id), None)
@@ -96,14 +113,10 @@ def similar(model, places, place_id, limit=LIMIT):
         and p["name"].casefold() != base["name"].casefold()
     ]
 
+    names = {m["id"]: m["name"] for m in boundaries.list_municipalities()}
+
     def reason(place):
-        if place["category"] == base["category"]:
-            shared = f"también es {place['category'].lower()}"
-        else:
-            shared = f"es {place['category'].lower()}, del mismo tipo de plan"
-        if place["municipality_id"] == base["municipality_id"]:
-            shared += " en el mismo municipio"
-        return f"Se parece a {base['name']}: {shared}."
+        return similarity_reason(base, place, names)
 
     query = model["matrix"][model["rows"][place_id]]
     return ranked(model, query, candidates, reason, limit)

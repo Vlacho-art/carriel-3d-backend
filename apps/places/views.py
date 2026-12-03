@@ -1,11 +1,11 @@
 """Vistas de lugares: validan y responden."""
 
-from django.http import JsonResponse
+from django.http import HttpResponse, JsonResponse
 from django.views.decorators.http import require_GET
 
 from apps.core.models import ApiError, DataStatus
 from apps.geodata.services import boundaries
-from apps.places.services import filters, live_refresh, repository
+from apps.places.services import featured, filters, live_refresh, media, photos, repository
 
 
 def meta():
@@ -15,6 +15,11 @@ def meta():
         "as_of": snapshot["as_of"],
         "attribution": snapshot["attribution"],
     }
+
+
+def page_of(found, criteria, view):
+    results = filters.paginate(found, criteria)
+    return results if view == "map" else [photos.attach(p, media.path_of) for p in results]
 
 
 @require_GET
@@ -34,11 +39,19 @@ def places(request):
             "count": len(found),
             "page": criteria["page"],
             "page_size": criteria["page_size"],
-            "results": filters.paginate(found, criteria),
+            "results": page_of(found, criteria, request.GET.get("view")),
             **meta(),
             **status,
         }
     )
+
+
+@require_GET
+def featured_places(request):
+    subregion = request.GET.get("subregion", "")
+    if subregion not in {s["id"] for s in boundaries.read_seed()}:
+        raise ApiError("invalid_parameter", "La subregión no existe.", 400)
+    return JsonResponse(featured.by_subregion(subregion, media.path_of))
 
 
 @require_GET
@@ -49,4 +62,14 @@ def place_detail(request, place_id):
         place = live_refresh.cached_place(place_id, ids)
     if place is None:
         raise ApiError("not_found", "El lugar no existe.", 404)
-    return JsonResponse({**place, **meta()})
+    return JsonResponse({**photos.attach(place, media.path_of), **meta()})
+
+
+@require_GET
+def photo(request, key):
+    content, kind = media.fetch(key)
+    response = HttpResponse(content, content_type=kind)
+    response["Cache-Control"] = "public, max-age=86400"
+    # El frontend está en otro origen.
+    response["Cross-Origin-Resource-Policy"] = "cross-origin"
+    return response

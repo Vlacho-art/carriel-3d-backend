@@ -28,3 +28,6 @@ node_modules/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Respuestas crudas de SerpApi (caché local)
+data/cache/
