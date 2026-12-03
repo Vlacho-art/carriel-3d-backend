@@ -26,7 +26,7 @@ def priced():
     data = featured.load()
     found += [
         {
-            "id": f"destacado:{p['municipality_id']}:{p['name']}",
+            "id": featured.key_of(p),
             "name": p["name"],
             "municipality_id": p["municipality_id"],
             "rating": p["rating"],

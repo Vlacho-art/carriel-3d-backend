@@ -21,6 +21,11 @@ def api_key():
     return found.group(1) if found else ""
 
 
+def cache_path(params):
+    digest = hashlib.sha256(json.dumps(params, sort_keys=True).encode()).hexdigest()[:16]
+    return CACHE_DIR / f"{params['engine']}-{digest}.json"
+
+
 class Client:
     """Cuenta las consultas nuevas y se detiene al llegar al tope."""
 
@@ -29,8 +34,7 @@ class Client:
         self.used = 0
 
     def search(self, params):
-        digest = hashlib.sha256(json.dumps(params, sort_keys=True).encode()).hexdigest()[:16]
-        path = CACHE_DIR / f"{params['engine']}-{digest}.json"
+        path = cache_path(params)
         if path.exists():
             return json.loads(path.read_text(encoding="utf-8"))
         key = api_key()
