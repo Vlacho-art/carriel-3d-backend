@@ -89,7 +89,14 @@ def apply(places, criteria, municipality_subregions):
     return [p for p in places if p["freshness"] != "closed" and matches(p)]
 
 
+def by_information(place):
+    """Primero lo que tiene más datos (PLAN D-29); a igualdad, por nombre."""
+    return (-place["score"], place["name"].casefold(), place["id"])
+
+
 def paginate(items, criteria):
+    if criteria["view"] == "card":
+        items = sorted(items, key=by_information)
     start = (criteria["page"] - 1) * criteria["page_size"]
     page = items[start : start + criteria["page_size"]]
     if criteria["view"] == "map":
