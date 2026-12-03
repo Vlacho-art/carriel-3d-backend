@@ -9,7 +9,7 @@ from apps.core.models import ApiError
 from apps.geodata.services import boundaries
 from apps.places.services import filters, repository
 from apps.recommender.ml import content_based
-from apps.recommender.services import budget
+from apps.recommender.services import budget, lodging
 
 
 def respond(items, model):
@@ -53,4 +53,15 @@ def budget_estimate(request):
         raise ApiError("invalid_parameter", "days y people son obligatorios.", 400)
     level = filters.choice(request.GET, "level", budget.LEVELS, "standard")
     found = boundaries.find_municipality(municipality)
-    return JsonResponse(budget.estimate(found, days, people, level))
+    chosen = request.GET.get("lodging")
+    cost = lodging.cost(found, chosen, days, people) if chosen else None
+    return JsonResponse(budget.estimate(found, days, people, level, lodging=cost))
+
+
+@require_GET
+def lodging_options(request):
+    municipality = request.GET.get("municipality")
+    if not municipality:
+        raise ApiError("invalid_parameter", "municipality es obligatorio.", 400)
+    found = boundaries.find_municipality(municipality)
+    return JsonResponse({"results": lodging.options(found)})

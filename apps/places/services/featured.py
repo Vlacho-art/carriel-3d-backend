@@ -157,8 +157,8 @@ def by_subregion(subregion_id, path_of):
         {
             **p,
             "municipality_name": names.get(p["municipality_id"]),
-            "image": path_of(photos.load().get(p["place_id"], {}).get("url")),
-            "photo": credit(photos.load().get(p["place_id"])),
+            "image": path_of((photos.of(p["place_id"]) or {}).get("url")),
+            "photo": credit(photos.of(p["place_id"])),
         }
         for p in data["places"]
         if p["subregion_id"] == subregion_id

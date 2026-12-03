@@ -94,9 +94,13 @@ def by_information(place):
     return (-place["score"], place["name"].casefold(), place["id"])
 
 
-def paginate(items, criteria):
+def paginate(items, criteria, first=None):
+    """`first` antepone un criterio al orden de las tarjetas."""
     if criteria["view"] == "card":
-        items = sorted(items, key=by_information)
+        key = by_information
+        if first:
+            key = lambda p: (first(p), by_information(p))  # noqa: E731
+        items = sorted(items, key=key)
     start = (criteria["page"] - 1) * criteria["page_size"]
     page = items[start : start + criteria["page_size"]]
     if criteria["view"] == "map":

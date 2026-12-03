@@ -1,6 +1,6 @@
 """Sirve las fotos desde nuestro backend: el navegador no llama a terceros (P2, CA-11).
 
-Solo se piden las URL que ya figuran en photos.json.
+Solo se piden las URL que ya figuran en photos.json y google_extras.json.
 """
 
 import hashlib
@@ -8,7 +8,7 @@ from functools import lru_cache
 
 from apps.core import http_client
 from apps.core.models import ApiError
-from apps.places.services import photos
+from apps.places.services import extras, photos
 
 MAX_BYTES = 1_500_000
 
@@ -23,7 +23,9 @@ def path_of(url):
 
 
 def known_urls():
-    return {key_of(p["url"]): p["url"] for p in photos.load().values()}
+    urls = [p["url"] for p in photos.load().values()]
+    urls += [p["image"] for p in extras.load().values() if p["image"]]
+    return {key_of(url): url for url in urls}
 
 
 @lru_cache(maxsize=64)  # memoria acotada en Render

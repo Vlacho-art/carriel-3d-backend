@@ -5,7 +5,7 @@ from django.views.decorators.http import require_GET
 
 from apps.core.models import ApiError, DataStatus
 from apps.geodata.services import boundaries
-from apps.places.services import featured, filters, live_refresh, media, photos, repository
+from apps.places.services import extras, featured, filters, live_refresh, media, photos, repository
 
 
 def meta():
@@ -17,8 +17,20 @@ def meta():
     }
 
 
+def verified_first():
+    """Hospedajes con reseñas y calificación publicadas primero; el resto no cambia."""
+    rated, texts = featured.ratings(), extras.load()
+
+    def key(place):
+        lodging = place["place_type"] == "lodging"
+        reviewed = lodging and bool(texts.get(place["id"], {}).get("reviews"))
+        return (not reviewed, not (lodging and place["id"] in rated))
+
+    return key
+
+
 def page_of(found, criteria, view):
-    results = filters.paginate(found, criteria)
+    results = filters.paginate(found, criteria, verified_first())
     return (
         results
         if view == "map"
