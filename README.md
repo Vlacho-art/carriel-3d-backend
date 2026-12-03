@@ -74,3 +74,11 @@ git checkout origin/data-build -- data/processed/places.json
 
 El registro de la ejecución queda en `data/processed/build_report.txt`, solo en `data-build`.
 
+## Muestra comparable de alojamiento (CA-10)
+
+`data/seed/lodging_comparable.csv`: 30 establecimientos distintos para medir si el error baja.
+
+- Misma `fecha_estadia` (AAAA-MM-DD), dos adultos, impuestos incluidos y una sola `fuente`.
+- `tipo`: hotel, hostal, finca, cabaña, hostería o casa rural (el más preciso).
+- `estrellas` y `capacidad`: solo si la fuente las indica; si no, vacías.
+- `servicios`: separados por `;` (por ejemplo `piscina;parqueadero;desayuno`).

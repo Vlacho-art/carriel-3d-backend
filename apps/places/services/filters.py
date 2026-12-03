@@ -6,6 +6,7 @@ from apps.core.models import ApiError
 from apps.places.models import INTERESTS, PLACE_TYPES
 
 MAX_PAGE_SIZE = 100
+MAX_MAP_PAGE_SIZE = 2000  # marcadores con campos mínimos (PLAN D-27)
 MAP_FIELDS = ("id", "name", "place_type", "municipality_id", "lat", "lon", "freshness")
 
 
@@ -41,6 +42,8 @@ def parse(params, municipality_ids, subregion_ids):
     query = params.get("q", "")
     if len(query) > 80:
         raise invalid("q admite máximo 80 caracteres.")
+    view = choice(params, "view", ("map", "card"), "card")
+    max_size = MAX_MAP_PAGE_SIZE if view == "map" else MAX_PAGE_SIZE
     found = {
         "municipality": choice(params, "municipality", municipality_ids),
         "subregion": choice(params, "subregion", subregion_ids),
@@ -50,9 +53,9 @@ def parse(params, municipality_ids, subregion_ids):
         "price_max": integer(params, "price_max", 0, 100_000_000),
         "score_min": integer(params, "score_min", 0, 100),
         "interests": set(interests),
-        "view": choice(params, "view", ("map", "card"), "card"),
+        "view": view,
         "page": integer(params, "page", 1, 100_000, 1),
-        "page_size": integer(params, "page_size", 1, MAX_PAGE_SIZE, 20),
+        "page_size": integer(params, "page_size", 1, max_size, 20),
     }
     low, high = found["price_min"], found["price_max"]
     if low is not None and high is not None and low > high:
