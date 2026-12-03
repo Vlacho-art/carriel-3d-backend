@@ -102,3 +102,7 @@ El registro de la ejecución queda en `data/processed/build_report.txt`, solo en
 - `python manage.py build_ratings` usa SearchApi (`SEARCHAPI_API_KEY`) y guarda en
   `data/processed/ratings.json` calificación, reseñas y precio de hospedajes del catálogo.
   Respuestas en `data/cache/searchapi/`; tope `--max-new` (25). Render no necesita la clave.
+- `python manage.py build_hotel_extras` guarda en `data/processed/google_extras.json` la foto y
+  hasta 3 fragmentos de reseñas (4 y 5 estrellas, sin autor) de hoteles. Es contenido de terceros:
+  borrar el archivo lo retira del sitio.
+- `GET /api/v1/budget/lodging-options/?municipality=<id>` y `budget/estimate/?…&lodging=<id>`.

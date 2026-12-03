@@ -1,6 +1,7 @@
 """Presupuesto estimado (RF-12) con la mediana de las tarifas de referencia (PLAN D-25, D-30).
 
-El alojamiento no se calcula: su modelo (ML-02) todavía no cumple CA-10.
+El alojamiento no usa modelo (ML-02 no cumple CA-10): solo entra si se elige un hospedaje
+con tarifa publicada (PLAN D-46).
 """
 
 import csv
@@ -91,13 +92,10 @@ def item(rows, name, municipality, days, people):
     }
 
 
-def estimate(municipality, days, people, level, rows=None):
+def estimate(municipality, days, people, level, rows=None, lodging=None):
     rows = load_tariffs() if rows is None else rows
     breakdown = {
-        "lodging": {
-            "status": "unavailable",
-            "reason": "Todavía no hay un modelo de alojamiento suficientemente preciso.",
-        },
+        "lodging": lodging or {"status": "unavailable", "reason": "Sin alojamiento elegido."},
         **{name: item(rows, name, municipality, days, people) for name in ITEMS},
     }
     known = [part for part in breakdown.values() if part["status"] == "estimated"]
@@ -115,5 +113,5 @@ def estimate(municipality, days, people, level, rows=None):
         "excluded": [n for n, part in breakdown.items() if part["status"] == "unavailable"],
         "currency": "COP",
         "estimated": True,
-        "model_version": f"referencia-{max(part['as_of'] for part in known)}",
+        "model_version": f"referencia-{max(part['as_of'] for part in known if 'as_of' in part)}",
     }

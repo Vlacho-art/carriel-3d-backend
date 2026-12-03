@@ -6,6 +6,8 @@ from urllib.parse import unquote
 
 from django.conf import settings
 
+from apps.places.services import extras
+
 PATH = settings.BASE_DIR / "data" / "processed" / "photos.json"
 
 
@@ -16,9 +18,20 @@ def load():
     return json.loads(PATH.read_text(encoding="utf-8"))["photos"]
 
 
+def of(place_id):
+    """La foto libre del lugar o, para hoteles, la publicada en Google (PLAN D-45)."""
+    free = load().get(place_id)
+    if free:
+        return free
+    image = extras.load().get(place_id, {}).get("image")
+    if not image:
+        return None
+    return {"url": image, "author": "Google", "license": None, "photo_url": None}
+
+
 def attach(place, path_of):
     """Añade `photo` (o None) a un lugar, con la ruta propia de la imagen."""
-    photo = load().get(place["id"])
+    photo = of(place["id"])
     if photo:
         photo = {**photo, "url": path_of(photo["url"])}
     return {**place, "photo": photo}
