@@ -49,6 +49,15 @@ class FeaturedTests(SimpleTestCase):
         for place in featured.load()["places"]:
             self.assertFalse({"description", "image", "url"} & set(place))
 
+    def test_places_carry_public_rating_only_when_known(self):
+        place_id, rating = next(iter(featured.ratings().items()))
+        body = self.client.get(f"/api/v1/places/{place_id}/").json()
+        self.assertEqual(body["public_rating"], rating)
+        other = next(
+            p["id"] for p in repository.current_places() if p["id"] not in featured.ratings()
+        )
+        self.assertIsNone(self.client.get(f"/api/v1/places/{other}/").json()["public_rating"])
+
     def test_commons_file_from_tags(self):
         self.assertEqual(photos.commons_file({"wikimedia_commons": "File:A.jpg"}), "A.jpg")
         self.assertIsNone(photos.commons_file({"image": "https://example.com/a.jpg"}))

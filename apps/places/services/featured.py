@@ -119,6 +119,27 @@ def load():
     return json.loads(PATH.read_text(encoding="utf-8"))
 
 
+@lru_cache(maxsize=1)
+def ratings():
+    """Id del lugar del catálogo -> calificación y precio públicos de referencia."""
+    data = load()
+    return {
+        p["place_id"]: {
+            "rating": p["rating"],
+            "reviews": p["reviews"],
+            "price_cop": p["price_cop"],
+            "check_in": data.get("check_in"),
+            "as_of": data["as_of"],
+        }
+        for p in data["places"]
+        if p["place_id"] and p["rating"]
+    }
+
+
+def attach_rating(place):
+    return {**place, "public_rating": ratings().get(place["id"])}
+
+
 def credit(photo):
     return {k: v for k, v in photo.items() if k != "url"} if photo else None
 
