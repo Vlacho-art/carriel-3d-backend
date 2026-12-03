@@ -19,7 +19,11 @@ def meta():
 
 def page_of(found, criteria, view):
     results = filters.paginate(found, criteria)
-    return results if view == "map" else [photos.attach(p, media.path_of) for p in results]
+    return (
+        results
+        if view == "map"
+        else [featured.attach_rating(photos.attach(p, media.path_of)) for p in results]
+    )
 
 
 @require_GET
@@ -62,7 +66,7 @@ def place_detail(request, place_id):
         place = live_refresh.cached_place(place_id, ids)
     if place is None:
         raise ApiError("not_found", "El lugar no existe.", 404)
-    return JsonResponse({**photos.attach(place, media.path_of), **meta()})
+    return JsonResponse({**featured.attach_rating(photos.attach(place, media.path_of)), **meta()})
 
 
 @require_GET
